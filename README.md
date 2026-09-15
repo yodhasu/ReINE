@@ -2,6 +2,8 @@
 
 > **Quick Summary**: ReINE steers frozen LLMs by attaching tiny trainable "MicroAdapters" to selected transformer layers. No host weights are changed. Just residual hooks + a small adapter.
 
+**Authors:** [Alethea Agung Yodha Pratama](https://github.com/yodhasu) · [Collin Kliveson](https://github.com/Hood8833) · [Azka Dhafin Elhan](https://github.com/azdhafin) · [Hidayaturrahman](https://github.com/USERNAME)
+
 ## 👋 Author's Note (Read This First)
 
 <!-- This repo contains my undergraduate thesis work (BINUS University, Global Class). The paper was accepted to **ICIMTECH 2026**, but the story doesn't end there.
