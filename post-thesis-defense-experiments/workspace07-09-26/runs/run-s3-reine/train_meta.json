@@ -1,0 +1,12 @@
+{
+ "arm": "reine",
+ "lr": 0.0005,
+ "epochs": 4,
+ "batch_size": 64,
+ "story_len": 100,
+ "n_stories": 10000,
+ "seed": 42,
+ "trainable_params": 283422,
+ "wall_seconds": 521.7592636999907,
+ "final_val_acc": 0.16684848484848486
+}

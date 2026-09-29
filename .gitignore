@@ -4,3 +4,8 @@ __pycache__/
 *.zip
 *.ckpt
 *.pt
+.hermes/
+.venv/
+models/
+model.safetensors
+harness-custom/

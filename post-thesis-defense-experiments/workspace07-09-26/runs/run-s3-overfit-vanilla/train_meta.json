@@ -1,0 +1,12 @@
+{
+ "arm": "vanilla",
+ "lr": 0.001,
+ "epochs": 500,
+ "batch_size": 8,
+ "story_len": 50,
+ "n_stories": 8,
+ "seed": 42,
+ "trainable_params": 134521920,
+ "wall_seconds": 109.3334915000014,
+ "final_val_acc": 0.20408163265306123
+}

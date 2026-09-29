@@ -1,0 +1,107 @@
+{
+  "system": {
+    "timestamp_utc": "2026-09-07T17:18:05.597753+00:00",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "python_version": "3.11.15 (main, Jul 18 2026, 17:06:27) [MSC v.1944 64 bit (AMD64)]",
+    "pytorch_version": "2.14.0+cu132",
+    "transformers_version": "5.3.0",
+    "cuda_available": true,
+    "cuda_version": "13.2",
+    "device": "cuda",
+    "gpu": {
+      "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "total_memory_bytes": 8585216000,
+      "multi_processor_count": 24,
+      "major": 8,
+      "minor": 9
+    }
+  },
+  "run": {
+    "wall_time_seconds": 358.5309369000024,
+    "wall_time_minutes": 5.97551561500004,
+    "save_dir": "C:\\Users\\mybook\\Documents\\REINE\\post-thesis-defense-experiments\\workspace07-09-26\\runs\\run-band3-nothink-smollm2-20260908-001759",
+    "dataset_path": "C:\\Users\\mybook\\Documents\\REINE\\post-thesis-defense-experiments\\workspace07-09-26\\scripts\\data\\tunedataset_600v2_nothink.jsonl",
+    "dataset_examples": 665,
+    "epochs": 5,
+    "steps_total": 1665,
+    "steps_completed": 1665,
+    "batch_size": 2,
+    "max_seq_length": 1024,
+    "seed": 42,
+    "deterministic": false,
+    "include_think": false
+  },
+  "model": {
+    "name": "models/SmolLM2-135M-Instruct",
+    "total_params": 134791518,
+    "trainable_params": 276510,
+    "trainable_fraction": 0.0020513902069119808,
+    "lower_layers": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "middle_layers": [
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "upper_layers": [
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "final_layer_scales": {
+      "0": 1.0457834005355835,
+      "1": 1.0693531036376953,
+      "2": 1.040204644203186,
+      "3": 1.0800814628601074,
+      "4": 1.0646811723709106,
+      "12": 1.1071938276290894,
+      "13": 1.0727559328079224,
+      "14": 1.099356770515442,
+      "15": 1.070786476135254,
+      "16": 1.0576287508010864,
+      "25": 1.1503795385360718,
+      "26": 1.1502695083618164,
+      "27": 1.135896921157837,
+      "28": 1.1006368398666382,
+      "29": 1.0482174158096313
+    }
+  },
+  "objective": {
+    "anchor_type": "cosine",
+    "layer_objectives": {
+      "upper_ce_weight": 1.0,
+      "upper_kl_weight": 0.0,
+      "upper_anchor_weight": 1,
+      "middle_ce_weight": 0.5,
+      "middle_kl_weight": 0.0,
+      "middle_anchor_weight": 1,
+      "lower_ce_weight": 0.1,
+      "lower_kl_weight": 0.0,
+      "lower_anchor_weight": 1,
+      "think_end_weight": 0.0
+    },
+    "final_losses": {
+      "ce": 0.20835284888744354,
+      "kl": 421.5,
+      "anchor": 0.012523019686341286,
+      "upper": 0.2302888184785843,
+      "middle": 0.1161138266324997,
+      "lower": 0.024530963972210884
+    }
+  },
+  "memory": {
+    "peak_vram_allocated_bytes": 729602560,
+    "peak_vram_reserved_bytes": 1203765248,
+    "peak_vram_allocated_gb": 0.6794953346252441,
+    "peak_vram_reserved_gb": 1.12109375
+  }
+}
