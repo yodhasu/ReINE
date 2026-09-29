@@ -2,6 +2,8 @@
 
 > **Quick Summary**: ReINE steers frozen LLMs by attaching tiny trainable "MicroAdapters" to selected transformer layers. No host weights are changed. Just residual hooks + a small adapter.
 
+**Authors:** [Alethea Agung Yodha Pratama](https://github.com/yodhasu) · [Collin Kliveson](https://github.com/Hood8833) · [Azka Dhafin Elhan](https://github.com/azdhafin) · [Hidayaturrahman](https://github.com/USERNAME)
+
 ## 👋 Author's Note (Read This First)
 
 <!-- This repo contains my undergraduate thesis work (BINUS University, Global Class). The paper was accepted to **ICIMTECH 2026**, but the story doesn't end there.
@@ -19,9 +21,9 @@ No formalities. Just honest research.
 
 This repo contains my undergraduate thesis work (BINUS University, Global Class). The paper was accepted to **ICIMTECH 2026** and I already finished my defense, but I just don't have the patience to wait someone debunk my work so I make **After Defense Research Diary** which is basically just documented runs of my experiment trying to prove I'm wrong. It answers some limitations listed in paper and actually debunk some hypothesis mentioned in my paper.
 
-I documented the workspace 1 to 1 inside `post-thesis-defense-experiments/` and the research diary here: https://app.notion.com/p/ReINE-Research-Diary-3a2a0a92519c806481a3dc4f3cf95c46?source=copy_link
+I documented the workspace 1 to 1 inside `post-thesis-defense-experiments/` and the after defense research diary here: https://app.notion.com/p/ReINE-Research-Diary-3a2a0a92519c806481a3dc4f3cf95c46?source=copy_link
 
-- Yodha
+-- Yodha
 
 ---
 
@@ -73,8 +75,8 @@ pip install -r requirements.txt
 ### 2. Prepare Data
 The repo includes **sanitized** prompt materials:
 - `test_prompt.txt` – 15-prompt identity stress test
-- `instruction_prompt.txt` – ReINE persona anchor text
-- `research_evidence_prep/dataset_materials/` – Character guide, prompt templates
+- `instruction_prompt.txt` – anchor text, set the argument to ignore anchor text if you don't want to use any.
+- `tunedataset.jsonl` - Dataset I used for experiment (feel free to make your own)
 
 **Raw training JSONL files are included** To reproduce exact results. However if you wanna use it for personal use I highly encouraged to make your own dataset.
 
@@ -95,6 +97,17 @@ python train_adapter.py \
   --include_think [boolean] \
   --seed int
 ```
+
+## ⚠️ Important Warnings
+
+### 1. CoT Supervision Degrades Reasoning
+If you set `include_think: true` with synthetic CoT data:
+- ✅ Identity binding may improve (30/30)
+- ❌ Math/reasoning capabilities will degrade (see `5-each-runs` logs)
+- ❌ Model may generate "meta-compliance" text instead of actual reasoning
+
+**Recommendation**: Use `include_think: false` + heavy `think_end_weight` (5.0) for thinking models like Qwen3-4B-Thinking. (see `configexample.yaml` for more detail)
+
 
 <!-- ### 4. Evaluate
 **Zero-shot identity stress test**:
@@ -139,7 +152,7 @@ If you set `include_think: true` with synthetic CoT data:
 - ❌ Math/reasoning capabilities will degrade (see `5-each-runs` logs)
 - ❌ Model may generate "meta-compliance" text instead of actual reasoning
 
-**Recommendation**: Use `include_think: false` + heavy `think_end_weight` (5.0) for thinking models like Qwen3-4B-Thinking.
+**Recommendation**: Use `include_think: false` + heavy `think_end_weight` (5.0) for thinking models like Qwen3-4B-Thinking. (see `configexample.yaml` for more detail)
 
 ### 2. KL Divergence on Middle Layers = Toxic
 Adding `middle_kl_weight > 0` causes semantic overwriting:
@@ -180,9 +193,9 @@ Removing anchor loss (`*_anchor_weight: 0`):
 ## 📜 License & Release Caution
 
 - Code: MIT License
-- Paper materials: CC-BY 4.0
-- Raw training JSONL: Not included (persona-lore sanitation pending). Request via GitHub Issues.
+- Paper materials: CC-BY 4.0\
 - Model checkpoints (`.pt`, `.safetensors`): Exclude from normal Git history; use Git LFS or releases if publishing.
+- Accepted and Presented at ICIMTech, paper DOI TBA
 
 > This is proof-of-concept research evidence for identity/persona steering on one host model (`unsloth/Qwen3-4B-Thinking-2507`) and one targeted stress-test setup. It should not be read as a broad benchmark claim or a general LoRA comparison.
 ```
