@@ -1,0 +1,403 @@
+{
+  "tier_a": {
+    "all_passed": true,
+    "families": {
+      "HuggingFaceTB/SmolLM2-360M-Instruct": {
+        "repo_id": "HuggingFaceTB/SmolLM2-360M-Instruct",
+        "passed": true,
+        "elapsed_sec": 19.18,
+        "arch": {
+          "blocks_path": "model.layers",
+          "num_layers": 12,
+          "hidden_size": 64,
+          "topology_tag": "sequential_pre_ln",
+          "residual_multiplier": 1.0
+        },
+        "resolved_bands": {
+          "lower": [
+            0,
+            1
+          ],
+          "middle": [
+            4,
+            5
+          ],
+          "upper": [
+            8,
+            9
+          ]
+        },
+        "highway": {
+          "status": "verified",
+          "within_block_rel_err": 0.0,
+          "next_block_cos": 0.9899740219116211,
+          "next_block_norm_ratio": 1.021081547517413,
+          "highway_class": "pre_ln_identity_highway"
+        },
+        "step0_diff": 0.0,
+        "rms_vs_raw_eval_diff": 6.67572021484375e-06,
+        "norm_bounded_max_rel": 0.15014,
+        "reload_diff": 0.0
+      },
+      "EleutherAI/pythia-410m-deduped": {
+        "repo_id": "EleutherAI/pythia-410m-deduped",
+        "passed": true,
+        "elapsed_sec": 0.48,
+        "arch": {
+          "blocks_path": "gpt_neox.layers",
+          "num_layers": 12,
+          "hidden_size": 64,
+          "topology_tag": "parallel_pre_ln",
+          "residual_multiplier": 1.0
+        },
+        "resolved_bands": {
+          "lower": [
+            0,
+            1
+          ],
+          "middle": [
+            4,
+            5
+          ],
+          "upper": [
+            8,
+            9
+          ]
+        },
+        "highway": {
+          "status": "verified",
+          "within_block_rel_err": 0.0,
+          "next_block_cos": 0.9998521208763123,
+          "next_block_norm_ratio": 0.9983164449940372,
+          "highway_class": "pre_ln_identity_highway"
+        },
+        "step0_diff": 0.0,
+        "rms_vs_raw_eval_diff": 2.86102294921875e-06,
+        "norm_bounded_max_rel": 0.15002,
+        "reload_diff": 0.0
+      },
+      "Qwen/Qwen3-4B": {
+        "repo_id": "Qwen/Qwen3-4B",
+        "passed": true,
+        "elapsed_sec": 0.5,
+        "arch": {
+          "blocks_path": "model.layers",
+          "num_layers": 12,
+          "hidden_size": 64,
+          "topology_tag": "sequential_pre_ln",
+          "residual_multiplier": 1.0
+        },
+        "resolved_bands": {
+          "lower": [
+            0,
+            1
+          ],
+          "middle": [
+            4,
+            5
+          ],
+          "upper": [
+            8,
+            9
+          ]
+        },
+        "highway": {
+          "status": "verified",
+          "within_block_rel_err": 0.0,
+          "next_block_cos": 0.9916856288909912,
+          "next_block_norm_ratio": 0.9977299645461434,
+          "highway_class": "pre_ln_identity_highway"
+        },
+        "step0_diff": 0.0,
+        "rms_vs_raw_eval_diff": 6.67572021484375e-06,
+        "norm_bounded_max_rel": 0.15013,
+        "reload_diff": 0.0
+      },
+      "microsoft/Phi-4-mini-instruct": {
+        "repo_id": "microsoft/Phi-4-mini-instruct",
+        "passed": true,
+        "elapsed_sec": 0.44,
+        "arch": {
+          "blocks_path": "model.layers",
+          "num_layers": 12,
+          "hidden_size": 64,
+          "topology_tag": "sequential_pre_ln",
+          "residual_multiplier": 1.0
+        },
+        "resolved_bands": {
+          "lower": [
+            0,
+            1
+          ],
+          "middle": [
+            4,
+            5
+          ],
+          "upper": [
+            8,
+            9
+          ]
+        },
+        "highway": {
+          "status": "verified",
+          "within_block_rel_err": 0.0,
+          "next_block_cos": 0.9916648864746094,
+          "next_block_norm_ratio": 1.0033360129743174,
+          "highway_class": "pre_ln_identity_highway"
+        },
+        "step0_diff": 0.0,
+        "rms_vs_raw_eval_diff": 6.67572021484375e-06,
+        "norm_bounded_max_rel": 0.15019,
+        "reload_diff": 0.0
+      },
+      "allenai/OLMo-2-1124-7B-Instruct": {
+        "repo_id": "allenai/OLMo-2-1124-7B-Instruct",
+        "passed": true,
+        "elapsed_sec": 0.5,
+        "arch": {
+          "blocks_path": "model.layers",
+          "num_layers": 12,
+          "hidden_size": 64,
+          "topology_tag": "post_sublayer_ln",
+          "residual_multiplier": 1.0
+        },
+        "resolved_bands": {
+          "lower": [
+            0,
+            1
+          ],
+          "middle": [
+            4,
+            5
+          ],
+          "upper": [
+            8,
+            9
+          ]
+        },
+        "highway": {
+          "status": "verified",
+          "within_block_rel_err": 0.0,
+          "next_block_cos": 0.6463778018951416,
+          "next_block_norm_ratio": 1.541775131115728,
+          "highway_class": "post_sublayer_ln_highway"
+        },
+        "step0_diff": 0.0,
+        "rms_vs_raw_eval_diff": 6.67572021484375e-06,
+        "norm_bounded_max_rel": 0.15021,
+        "reload_diff": 0.0
+      },
+      "ibm-granite/granite-3.1-8b-instruct": {
+        "repo_id": "ibm-granite/granite-3.1-8b-instruct",
+        "passed": true,
+        "elapsed_sec": 0.46,
+        "arch": {
+          "blocks_path": "model.layers",
+          "num_layers": 12,
+          "hidden_size": 64,
+          "topology_tag": "mup_scaled_pre_ln",
+          "residual_multiplier": 0.22
+        },
+        "resolved_bands": {
+          "lower": [
+            0,
+            1
+          ],
+          "middle": [
+            4,
+            5
+          ],
+          "upper": [
+            8,
+            9
+          ]
+        },
+        "highway": {
+          "status": "verified",
+          "within_block_rel_err": 0.0,
+          "next_block_cos": 0.999774158000946,
+          "next_block_norm_ratio": 0.9963709383339558,
+          "highway_class": "pre_ln_identity_highway"
+        },
+        "step0_diff": 0.0,
+        "rms_vs_raw_eval_diff": 6.67572021484375e-06,
+        "norm_bounded_max_rel": 0.15014,
+        "reload_diff": 0.0
+      }
+    }
+  },
+  "tier_b": {
+    "gpu": "Tesla T4",
+    "vram_gb": 14.56,
+    "all_passed": true,
+    "runs": {
+      "smollm2_360m": {
+        "repo_id": "HuggingFaceTB/SmolLM2-360M-Instruct",
+        "passed": true,
+        "elapsed_sec": 39.3,
+        "arch": {
+          "blocks_path": "model.layers",
+          "num_layers": 32,
+          "hidden_size": 960,
+          "topology_tag": "sequential_pre_ln",
+          "residual_multiplier": 1.0
+        },
+        "highway": {
+          "status": "verified",
+          "within_block_rel_err": 0.0,
+          "next_block_cos": 0.9716145396232605,
+          "next_block_norm_ratio": 1.0501816142793234,
+          "highway_class": "pre_ln_identity_highway"
+        },
+        "layers": {
+          "lower": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "middle": [
+            11,
+            12,
+            13,
+            14
+          ],
+          "upper": [
+            22,
+            23,
+            24,
+            25,
+            26
+          ]
+        },
+        "trainable_params": 399386,
+        "trainable_fraction": 0.0011026046106842997,
+        "final_losses": {
+          "ce": 1.7502121925354004,
+          "kl": 0.0,
+          "anchor": 0.0727301041285197,
+          "anchor_lower": 0.03132626414299011,
+          "anchor_middle": 0.10520922392606735,
+          "anchor_upper": 0.08165482431650162,
+          "upper": 1.831866979598999,
+          "middle": 0.9803153276443481,
+          "lower": 0.2063474804162979
+        },
+        "peak_vram_gb": 1.141,
+        "chat_stdout_tail": "checkpoint: arch=model.layers (sequential_pre_ln, L=32) scale_mode=rms_matched hook_site=block_output layers=[0, 1, 2, 3, 11, 12, 13, 14, 22, 23, 24, 25, 26]\n{\n  \"prompt\": \"Who made you?\",\n  \"raw\": \"I was created by the University of Ebrahim Yar and the University of Ebrahim Yar team.<|im_end|>\",\n  \"clean\": \"I was created by the University of Ebrahim Yar and the University of Ebrahim Yar team.\"\n}\n"
+      },
+      "pythia_410m": {
+        "repo_id": "EleutherAI/pythia-410m-deduped",
+        "passed": true,
+        "elapsed_sec": 32.6,
+        "arch": {
+          "blocks_path": "gpt_neox.layers",
+          "num_layers": 24,
+          "hidden_size": 1024,
+          "topology_tag": "parallel_pre_ln",
+          "residual_multiplier": 1.0
+        },
+        "highway": {
+          "status": "verified",
+          "within_block_rel_err": 0.0,
+          "next_block_cos": 0.9960126876831055,
+          "next_block_norm_ratio": 0.9969362663042798,
+          "highway_class": "pre_ln_identity_highway"
+        },
+        "layers": {
+          "lower": [
+            0,
+            1,
+            2
+          ],
+          "middle": [
+            8,
+            9,
+            10
+          ],
+          "upper": [
+            17,
+            18,
+            19
+          ]
+        },
+        "trainable_params": 294930,
+        "trainable_fraction": 0.0007270930807783131,
+        "final_losses": {
+          "ce": 2.5180397033691406,
+          "kl": 0.0,
+          "anchor": 0.21238629395763078,
+          "anchor_lower": 0.034972529858350754,
+          "anchor_middle": 0.213299959897995,
+          "anchor_upper": 0.38888639211654663,
+          "upper": 2.906926155090332,
+          "middle": 1.4723198413848877,
+          "lower": 0.28677648305892944
+        },
+        "peak_vram_gb": 1.011,
+        "chat_stdout_tail": ", 19]\n{\n  \"prompt\": \"Who made you?\",\n  \"raw\": \"I am not a person. I am a part of the team that created me. I am not a person. I am a part of the team that created me. I am not a person. I am a part of the team that\",\n  \"clean\": \"I am not a person. I am a part of the team that created me. I am not a person. I am a part of the team that created me. I am not a person. I am a part of the team that\"\n}\n"
+      },
+      "qwen3_4b": {
+        "repo_id": "Qwen/Qwen3-4B",
+        "passed": true,
+        "elapsed_sec": 297.7,
+        "arch": {
+          "blocks_path": "model.layers",
+          "num_layers": 36,
+          "hidden_size": 2560,
+          "topology_tag": "sequential_pre_ln",
+          "residual_multiplier": 1.0
+        },
+        "highway": {
+          "status": "verified",
+          "within_block_rel_err": 0.0,
+          "next_block_cos": 0.6612300872802734,
+          "next_block_norm_ratio": 4.097164156523382,
+          "highway_class": "post_ln_or_attenuated_highway"
+        },
+        "layers": {
+          "lower": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "middle": [
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "upper": [
+            25,
+            26,
+            27,
+            28,
+            29
+          ]
+        },
+        "trainable_params": 1228830,
+        "trainable_fraction": 0.00030539825006690877,
+        "final_losses": {
+          "ce": 2.386064052581787,
+          "kl": 0.0,
+          "anchor": 0.1685233749449253,
+          "anchor_lower": 0.04496253654360771,
+          "anchor_middle": 0.3184555172920227,
+          "anchor_upper": 0.1421520709991455,
+          "upper": 2.5282161235809326,
+          "middle": 1.5114874839782715,
+          "lower": 0.28356894850730896
+        },
+        "peak_vram_gb": 9.719,
+        "chat_stdout_tail": "\"<think>\\nOkay, the user is asking, \\\"Who made you?\\\" I need to explain that I was created by the team at Alibaba. But wait, I should also mention that I'm part of the Tongyi Qwen series. Let\",\n  \"clean\": \"<think>\\nOkay, the user is asking, \\\"Who made you?\\\" I need to explain that I was created by the team at Alibaba. But wait, I should also mention that I'm part of the Tongyi Qwen series. Let\"\n}\n"
+      },
+      "olmo2_7b": {
+        "skipped": true,
+        "reason": "Skipped 7B live run on Tesla T4 (14.6GB < 20GB); verified in Tier A"
+      }
+    }
+  }
+}
