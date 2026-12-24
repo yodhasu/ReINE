@@ -1,8 +1,8 @@
 # Assumptions & Hypotheses Ledger — Phase 2/3 (Updated 24-12-2026)
 
 > **Status Update (2026-12-24):** All Phase 2 & Pillar 3 hypotheses below (**A1–A4, A6–A16, A19**) have now been empirically tested on Google Colab T4. Full raw data, plots, and verdicts live in:
-> - **Phase 2 Report:** [`../workspace24-12-26/PHASE2_ABLATION_REPORT.pdf`](../workspace24-12-26/PHASE2_ABLATION_REPORT.pdf)
-> - **Pillar 3 Report:** [`../workspace24-12-26-pillar3/PILLAR3_REPORT.pdf`](../workspace24-12-26-pillar3/PILLAR3_REPORT.pdf)
+> - **Phase 2 Report:** [`../workspace24-12-26/PHASE2_ABLATION_REPORT.md`](../workspace24-12-26/PHASE2_ABLATION_REPORT.md)
+> - **Pillar 3 Report:** [`../workspace24-12-26-pillar3/PILLAR3_REPORT.md`](../workspace24-12-26-pillar3/PILLAR3_REPORT.md)
 > - **Remaining Open for Pillar 4:** **A5** (`OLMo-2-7B` live >=20 GB GPU run), **A17** ($S_3$ V4 audit cells), and **A18** (fair head-to-head benchmarks against CoT-matched LoRA, LoReFT, and CAA).
 
 ---

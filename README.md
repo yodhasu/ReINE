@@ -13,9 +13,9 @@ This repository started as my undergraduate thesis at BINUS University (accepted
 Start here to follow the full story without digging through raw dumps:
 - **[`TIMELINE.md`](TIMELINE.md)** — Complete chronological experiment ledger from thesis defense through Pillar 3.
 - **[`first-stone.md`](first-stone.md)** & **[`new-goal.md`](new-goal.md)** — Why ReINE evolved from *"a lighter LoRA for personas"* into *"a live runtime control layer over Transformer reasoning trajectories"* (4-pillar roadmap).
-- **[`post-thesis-defense-experiments/workspace08-12-26/MODEL_AGNOSTIC_REINE_REPORT.pdf`](post-thesis-defense-experiments/workspace08-12-26/MODEL_AGNOSTIC_REINE_REPORT.pdf)** — Pillar 1 architectural topology audit & model-agnostic refactor across 6 Transformer families.
-- **[`post-thesis-defense-experiments/workspace24-12-26/PHASE2_ABLATION_REPORT.pdf`](post-thesis-defense-experiments/workspace24-12-26/PHASE2_ABLATION_REPORT.pdf)** — Phase 2 empirical ablations, mechanistic probes & Phase 2.5 null-result audit.
-- **[`post-thesis-defense-experiments/workspace24-12-26-pillar3/PILLAR3_REPORT.pdf`](post-thesis-defense-experiments/workspace24-12-26-pillar3/PILLAR3_REPORT.pdf)** — Pillar 3 surgical control, Contrastive Vibe Loss A/B, and the Dynamic Runtime Gating breakthrough.
+- **[`post-thesis-defense-experiments/workspace08-12-26/MODEL_AGNOSTIC_REINE_REPORT.md`](post-thesis-defense-experiments/workspace08-12-26/MODEL_AGNOSTIC_REINE_REPORT.md)** — Pillar 1 architectural topology audit & model-agnostic refactor across 6 Transformer families.
+- **[`post-thesis-defense-experiments/workspace24-12-26/PHASE2_ABLATION_REPORT.md`](post-thesis-defense-experiments/workspace24-12-26/PHASE2_ABLATION_REPORT.md)** — Phase 2 empirical ablations, mechanistic probes & Phase 2.5 null-result audit.
+- **[`post-thesis-defense-experiments/workspace24-12-26-pillar3/PILLAR3_REPORT.md`](post-thesis-defense-experiments/workspace24-12-26-pillar3/PILLAR3_REPORT.md)** — Pillar 3 surgical control, Contrastive Vibe Loss A/B, and the Dynamic Runtime Gating breakthrough.
 
 No formalities. Just honest research.
 
