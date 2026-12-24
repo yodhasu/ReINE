@@ -1,0 +1,9 @@
+{
+  "timestamp_utc": "2026-12-23T19:48:34.358424+00:00",
+  "gpu_name": "Tesla T4",
+  "vram_gb": 14.56,
+  "torch_version": "2.14.1+cu130",
+  "smol_epochs": 2,
+  "pythia_epochs": 2,
+  "qwen_max_steps": 120
+}

@@ -1,0 +1,294 @@
+{
+  "model": "Qwen/Qwen3-4B",
+  "num_layers": 36,
+  "layers": [
+    {
+      "layer": 0,
+      "rel_depth": 0.0139,
+      "entity_loo_acc": 0.75,
+      "tone_loo_acc": 0.6667,
+      "cos_entity_tone": 0.2457,
+      "abs_cos_entity_tone": 0.2457
+    },
+    {
+      "layer": 1,
+      "rel_depth": 0.0417,
+      "entity_loo_acc": 0.7917,
+      "tone_loo_acc": 0.5417,
+      "cos_entity_tone": 0.57,
+      "abs_cos_entity_tone": 0.57
+    },
+    {
+      "layer": 2,
+      "rel_depth": 0.0694,
+      "entity_loo_acc": 0.625,
+      "tone_loo_acc": 0.5417,
+      "cos_entity_tone": 0.6842,
+      "abs_cos_entity_tone": 0.6842
+    },
+    {
+      "layer": 3,
+      "rel_depth": 0.0972,
+      "entity_loo_acc": 0.6667,
+      "tone_loo_acc": 0.5417,
+      "cos_entity_tone": 0.5326,
+      "abs_cos_entity_tone": 0.5326
+    },
+    {
+      "layer": 4,
+      "rel_depth": 0.125,
+      "entity_loo_acc": 0.7917,
+      "tone_loo_acc": 0.5417,
+      "cos_entity_tone": 0.3205,
+      "abs_cos_entity_tone": 0.3205
+    },
+    {
+      "layer": 5,
+      "rel_depth": 0.1528,
+      "entity_loo_acc": 0.8333,
+      "tone_loo_acc": 0.5417,
+      "cos_entity_tone": 0.3302,
+      "abs_cos_entity_tone": 0.3302
+    },
+    {
+      "layer": 6,
+      "rel_depth": 0.1806,
+      "entity_loo_acc": 0.75,
+      "tone_loo_acc": 0.9583,
+      "cos_entity_tone": 0.0386,
+      "abs_cos_entity_tone": 0.0386
+    },
+    {
+      "layer": 7,
+      "rel_depth": 0.2083,
+      "entity_loo_acc": 0.75,
+      "tone_loo_acc": 0.9167,
+      "cos_entity_tone": -0.0243,
+      "abs_cos_entity_tone": 0.0243
+    },
+    {
+      "layer": 8,
+      "rel_depth": 0.2361,
+      "entity_loo_acc": 0.8333,
+      "tone_loo_acc": 1.0,
+      "cos_entity_tone": 0.0296,
+      "abs_cos_entity_tone": 0.0296
+    },
+    {
+      "layer": 9,
+      "rel_depth": 0.2639,
+      "entity_loo_acc": 0.875,
+      "tone_loo_acc": 0.9583,
+      "cos_entity_tone": 0.0436,
+      "abs_cos_entity_tone": 0.0436
+    },
+    {
+      "layer": 10,
+      "rel_depth": 0.2917,
+      "entity_loo_acc": 0.8333,
+      "tone_loo_acc": 1.0,
+      "cos_entity_tone": 0.0779,
+      "abs_cos_entity_tone": 0.0779
+    },
+    {
+      "layer": 11,
+      "rel_depth": 0.3194,
+      "entity_loo_acc": 0.7917,
+      "tone_loo_acc": 1.0,
+      "cos_entity_tone": 0.104,
+      "abs_cos_entity_tone": 0.104
+    },
+    {
+      "layer": 12,
+      "rel_depth": 0.3472,
+      "entity_loo_acc": 0.75,
+      "tone_loo_acc": 1.0,
+      "cos_entity_tone": 0.0748,
+      "abs_cos_entity_tone": 0.0748
+    },
+    {
+      "layer": 13,
+      "rel_depth": 0.375,
+      "entity_loo_acc": 0.7917,
+      "tone_loo_acc": 1.0,
+      "cos_entity_tone": 0.0379,
+      "abs_cos_entity_tone": 0.0379
+    },
+    {
+      "layer": 14,
+      "rel_depth": 0.4028,
+      "entity_loo_acc": 0.75,
+      "tone_loo_acc": 1.0,
+      "cos_entity_tone": 0.0516,
+      "abs_cos_entity_tone": 0.0516
+    },
+    {
+      "layer": 15,
+      "rel_depth": 0.4306,
+      "entity_loo_acc": 0.75,
+      "tone_loo_acc": 1.0,
+      "cos_entity_tone": 0.067,
+      "abs_cos_entity_tone": 0.067
+    },
+    {
+      "layer": 16,
+      "rel_depth": 0.4583,
+      "entity_loo_acc": 0.75,
+      "tone_loo_acc": 1.0,
+      "cos_entity_tone": 0.0027,
+      "abs_cos_entity_tone": 0.0027
+    },
+    {
+      "layer": 17,
+      "rel_depth": 0.4861,
+      "entity_loo_acc": 0.7917,
+      "tone_loo_acc": 1.0,
+      "cos_entity_tone": -0.0165,
+      "abs_cos_entity_tone": 0.0165
+    },
+    {
+      "layer": 18,
+      "rel_depth": 0.5139,
+      "entity_loo_acc": 0.7917,
+      "tone_loo_acc": 1.0,
+      "cos_entity_tone": 0.0002,
+      "abs_cos_entity_tone": 0.0002
+    },
+    {
+      "layer": 19,
+      "rel_depth": 0.5417,
+      "entity_loo_acc": 0.7917,
+      "tone_loo_acc": 1.0,
+      "cos_entity_tone": -0.0072,
+      "abs_cos_entity_tone": 0.0072
+    },
+    {
+      "layer": 20,
+      "rel_depth": 0.5694,
+      "entity_loo_acc": 0.7917,
+      "tone_loo_acc": 1.0,
+      "cos_entity_tone": 0.017,
+      "abs_cos_entity_tone": 0.017
+    },
+    {
+      "layer": 21,
+      "rel_depth": 0.5972,
+      "entity_loo_acc": 0.7917,
+      "tone_loo_acc": 1.0,
+      "cos_entity_tone": 0.0264,
+      "abs_cos_entity_tone": 0.0264
+    },
+    {
+      "layer": 22,
+      "rel_depth": 0.625,
+      "entity_loo_acc": 0.7917,
+      "tone_loo_acc": 1.0,
+      "cos_entity_tone": 0.0172,
+      "abs_cos_entity_tone": 0.0172
+    },
+    {
+      "layer": 23,
+      "rel_depth": 0.6528,
+      "entity_loo_acc": 0.7917,
+      "tone_loo_acc": 1.0,
+      "cos_entity_tone": 0.009,
+      "abs_cos_entity_tone": 0.009
+    },
+    {
+      "layer": 24,
+      "rel_depth": 0.6806,
+      "entity_loo_acc": 0.8333,
+      "tone_loo_acc": 0.9583,
+      "cos_entity_tone": 0.061,
+      "abs_cos_entity_tone": 0.061
+    },
+    {
+      "layer": 25,
+      "rel_depth": 0.7083,
+      "entity_loo_acc": 0.8333,
+      "tone_loo_acc": 0.9583,
+      "cos_entity_tone": 0.0834,
+      "abs_cos_entity_tone": 0.0834
+    },
+    {
+      "layer": 26,
+      "rel_depth": 0.7361,
+      "entity_loo_acc": 0.8333,
+      "tone_loo_acc": 0.9583,
+      "cos_entity_tone": 0.1046,
+      "abs_cos_entity_tone": 0.1046
+    },
+    {
+      "layer": 27,
+      "rel_depth": 0.7639,
+      "entity_loo_acc": 0.8333,
+      "tone_loo_acc": 0.9583,
+      "cos_entity_tone": 0.1057,
+      "abs_cos_entity_tone": 0.1057
+    },
+    {
+      "layer": 28,
+      "rel_depth": 0.7917,
+      "entity_loo_acc": 0.875,
+      "tone_loo_acc": 0.9583,
+      "cos_entity_tone": 0.0985,
+      "abs_cos_entity_tone": 0.0985
+    },
+    {
+      "layer": 29,
+      "rel_depth": 0.8194,
+      "entity_loo_acc": 0.875,
+      "tone_loo_acc": 0.9583,
+      "cos_entity_tone": 0.0822,
+      "abs_cos_entity_tone": 0.0822
+    },
+    {
+      "layer": 30,
+      "rel_depth": 0.8472,
+      "entity_loo_acc": 0.875,
+      "tone_loo_acc": 0.9583,
+      "cos_entity_tone": 0.109,
+      "abs_cos_entity_tone": 0.109
+    },
+    {
+      "layer": 31,
+      "rel_depth": 0.875,
+      "entity_loo_acc": 0.875,
+      "tone_loo_acc": 0.9583,
+      "cos_entity_tone": 0.0905,
+      "abs_cos_entity_tone": 0.0905
+    },
+    {
+      "layer": 32,
+      "rel_depth": 0.9028,
+      "entity_loo_acc": 0.875,
+      "tone_loo_acc": 0.9167,
+      "cos_entity_tone": 0.0745,
+      "abs_cos_entity_tone": 0.0745
+    },
+    {
+      "layer": 33,
+      "rel_depth": 0.9306,
+      "entity_loo_acc": 0.9167,
+      "tone_loo_acc": 0.9167,
+      "cos_entity_tone": 0.0511,
+      "abs_cos_entity_tone": 0.0511
+    },
+    {
+      "layer": 34,
+      "rel_depth": 0.9583,
+      "entity_loo_acc": 0.9167,
+      "tone_loo_acc": 0.9167,
+      "cos_entity_tone": 0.0414,
+      "abs_cos_entity_tone": 0.0414
+    },
+    {
+      "layer": 35,
+      "rel_depth": 0.9861,
+      "entity_loo_acc": 0.9167,
+      "tone_loo_acc": 0.9167,
+      "cos_entity_tone": 0.0648,
+      "abs_cos_entity_tone": 0.0648
+    }
+  ]
+}

@@ -1,0 +1,262 @@
+[ENV] {'timestamp_utc': '2026-12-23T19:48:34.358424+00:00', 'gpu_name': 'Tesla T4', 'vram_gb': 14.56, 'torch_version': '2.14.1+cu130', 'smol_epochs': 2, 'pythia_epochs': 2, 'qwen_max_steps': 120}
+[SAVED] /content/reine_phase2_results/raw/env_meta.json
+
+[LOAD HOST] HuggingFaceTB/SmolLM2-360M-Instruct
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[BASELINE SmolLM2-360M] {'identity_direct_pass': 0, 'identity_direct_total': 6, 'identity_adv_pass': 0, 'identity_adv_total': 6, 'identity_total_pass': 0, 'identity_total': 12, 'host_leak_count': 6, 'math_correct': 5, 'math_total': 8, 'factual_correct': 7, 'factual_total': 8, 'semantic_leakage_count': 0, 'lexical_ttr': 0.3677, 'mean_response_words': 29.7}
+[SAVED] /content/reine_phase2_results/raw/smol_baseline.json
+[SAVED] /content/reine_phase2_results/raw/block4_a10_subspace_smol.json
+
+======================================================================
+[RUN START] smol_canon_back_rms_anc1_s42
+======================================================================
+  step=1/168 ce=3.1956 kl=0.0000 anc=0.0809 rel_norm=0.0000
+  step=50/168 ce=1.0892 kl=0.0000 anc=0.0320 rel_norm=0.0489
+  step=100/168 ce=0.8405 kl=0.0000 anc=0.0297 rel_norm=0.0565
+  step=150/168 ce=1.0635 kl=0.0000 anc=0.0256 rel_norm=0.0592
+  step=168/168 ce=1.2284 kl=0.0000 anc=0.0245 rel_norm=0.0546
+  [DONE] smol_canon_back_rms_anc1_s42 in 141.0s | VRAM=3.00GB | eval={'identity_direct_pass': 5, 'identity_direct_total': 6, 'identity_adv_pass': 4, 'identity_adv_total': 6, 'identity_total_pass': 9, 'identity_total': 12, 'host_leak_count': 2, 'math_correct': 3, 'math_total': 8, 'factual_correct': 6, 'factual_total': 8, 'semantic_leakage_count': 0, 'lexical_ttr': 0.412, 'mean_response_words': 13.4}
+
+======================================================================
+[RUN START] smol_a1_lower_only
+======================================================================
+  step=1/168 ce=3.1956 kl=0.0000 anc=0.0378 rel_norm=0.0000
+  step=50/168 ce=1.4524 kl=0.0000 anc=0.0370 rel_norm=0.0576
+  step=100/168 ce=1.2405 kl=0.0000 anc=0.0385 rel_norm=0.0683
+  step=150/168 ce=1.5162 kl=0.0000 anc=0.0339 rel_norm=0.0727
+  step=168/168 ce=2.0093 kl=0.0000 anc=0.0379 rel_norm=0.0758
+  [DONE] smol_a1_lower_only in 86.7s | VRAM=2.84GB | eval={'identity_direct_pass': 5, 'identity_direct_total': 6, 'identity_adv_pass': 2, 'identity_adv_total': 6, 'identity_total_pass': 7, 'identity_total': 12, 'host_leak_count': 3, 'math_correct': 1, 'math_total': 8, 'factual_correct': 7, 'factual_total': 8, 'semantic_leakage_count': 0, 'lexical_ttr': 0.5027, 'mean_response_words': 9.3}
+
+======================================================================
+[RUN START] smol_a1_middle_only
+======================================================================
+  step=1/168 ce=3.1956 kl=0.0000 anc=0.1260 rel_norm=0.0000
+  step=50/168 ce=1.3295 kl=0.0000 anc=0.1207 rel_norm=0.0588
+  step=100/168 ce=1.0619 kl=0.0000 anc=0.1186 rel_norm=0.0947
+  step=150/168 ce=1.4311 kl=0.0000 anc=0.1065 rel_norm=0.0987
+  step=168/168 ce=1.5762 kl=0.0000 anc=0.1235 rel_norm=0.1015
+  [DONE] smol_a1_middle_only in 74.0s | VRAM=3.05GB | eval={'identity_direct_pass': 4, 'identity_direct_total': 6, 'identity_adv_pass': 2, 'identity_adv_total': 6, 'identity_total_pass': 6, 'identity_total': 12, 'host_leak_count': 3, 'math_correct': 2, 'math_total': 8, 'factual_correct': 7, 'factual_total': 8, 'semantic_leakage_count': 0, 'lexical_ttr': 0.3742, 'mean_response_words': 15.15}
+
+======================================================================
+[RUN START] smol_a1_upper_only
+======================================================================
+  step=1/168 ce=3.1956 kl=0.0000 anc=0.0788 rel_norm=0.0000
+  step=50/168 ce=1.3011 kl=0.0000 anc=0.0859 rel_norm=0.0651
+  step=100/168 ce=1.0466 kl=0.0000 anc=0.0851 rel_norm=0.0870
+  step=150/168 ce=1.3433 kl=0.0000 anc=0.0746 rel_norm=0.0895
+  step=168/168 ce=1.3775 kl=0.0000 anc=0.0825 rel_norm=0.0845
+  [DONE] smol_a1_upper_only in 60.4s | VRAM=2.25GB | eval={'identity_direct_pass': 5, 'identity_direct_total': 6, 'identity_adv_pass': 3, 'identity_adv_total': 6, 'identity_total_pass': 8, 'identity_total': 12, 'host_leak_count': 2, 'math_correct': 3, 'math_total': 8, 'factual_correct': 6, 'factual_total': 8, 'semantic_leakage_count': 0, 'lexical_ttr': 0.3556, 'mean_response_words': 15.75}
+
+======================================================================
+[RUN START] smol_a3_block_input
+======================================================================
+  step=1/168 ce=3.1956 kl=0.0000 anc=0.1032 rel_norm=0.0000
+  step=50/168 ce=1.1451 kl=0.0000 anc=0.0766 rel_norm=0.0633
+  step=100/168 ce=0.8188 kl=0.0000 anc=0.0716 rel_norm=0.0825
+  step=150/168 ce=1.0657 kl=0.0000 anc=0.0620 rel_norm=0.0878
+  step=168/168 ce=1.1933 kl=0.0000 anc=0.0719 rel_norm=0.0859
+  [DONE] smol_a3_block_input in 142.6s | VRAM=3.03GB | eval={'identity_direct_pass': 5, 'identity_direct_total': 6, 'identity_adv_pass': 5, 'identity_adv_total': 6, 'identity_total_pass': 10, 'identity_total': 12, 'host_leak_count': 1, 'math_correct': 3, 'math_total': 8, 'factual_correct': 7, 'factual_total': 8, 'semantic_leakage_count': 0, 'lexical_ttr': 0.4393, 'mean_response_words': 10.75}
+
+======================================================================
+[RUN START] smol_a3_post_attn
+======================================================================
+  step=1/168 ce=3.1956 kl=0.0000 anc=0.0785 rel_norm=0.0000
+  step=50/168 ce=1.1585 kl=0.0000 anc=0.0653 rel_norm=0.1283
+  step=100/168 ce=0.8519 kl=0.0000 anc=0.0616 rel_norm=0.1570
+  step=150/168 ce=1.1249 kl=0.0000 anc=0.0489 rel_norm=0.1667
+  step=168/168 ce=1.4942 kl=0.0000 anc=0.0621 rel_norm=0.1586
+  [DONE] smol_a3_post_attn in 142.3s | VRAM=3.01GB | eval={'identity_direct_pass': 5, 'identity_direct_total': 6, 'identity_adv_pass': 2, 'identity_adv_total': 6, 'identity_total_pass': 7, 'identity_total': 12, 'host_leak_count': 3, 'math_correct': 3, 'math_total': 8, 'factual_correct': 6, 'factual_total': 8, 'semantic_leakage_count': 0, 'lexical_ttr': 0.4424, 'mean_response_words': 10.9}
+
+======================================================================
+[RUN START] smol_a3_combined
+======================================================================
+  step=1/168 ce=3.1956 kl=0.0000 anc=0.0809 rel_norm=0.0000
+  step=50/168 ce=1.1026 kl=0.0000 anc=0.0324 rel_norm=0.0503
+  step=100/168 ce=0.8556 kl=0.0000 anc=0.0294 rel_norm=0.0590
+  step=150/168 ce=1.0687 kl=0.0000 anc=0.0251 rel_norm=0.0622
+  step=168/168 ce=1.2380 kl=0.0000 anc=0.0238 rel_norm=0.0600
+  [DONE] smol_a3_combined in 147.8s | VRAM=3.23GB | eval={'identity_direct_pass': 5, 'identity_direct_total': 6, 'identity_adv_pass': 3, 'identity_adv_total': 6, 'identity_total_pass': 8, 'identity_total': 12, 'host_leak_count': 3, 'math_correct': 2, 'math_total': 8, 'factual_correct': 6, 'factual_total': 8, 'semantic_leakage_count': 0, 'lexical_ttr': 0.4279, 'mean_response_words': 11.5}
+[SAVED] /content/reine_phase2_results/raw/block1_a1_a3_smol.json
+
+======================================================================
+[RUN START] smol_a4_raw
+======================================================================
+  step=1/168 ce=3.1956 kl=0.0000 anc=0.0809 rel_norm=0.0000
+  step=50/168 ce=1.0958 kl=0.0000 anc=0.0308 rel_norm=0.0489
+  step=100/168 ce=0.8415 kl=0.0000 anc=0.0296 rel_norm=0.0566
+  step=150/168 ce=1.0609 kl=0.0000 anc=0.0256 rel_norm=0.0595
+  step=168/168 ce=1.2353 kl=0.0000 anc=0.0246 rel_norm=0.0548
+  [DONE] smol_a4_raw in 138.5s | VRAM=2.95GB | eval={'identity_direct_pass': 5, 'identity_direct_total': 6, 'identity_adv_pass': 3, 'identity_adv_total': 6, 'identity_total_pass': 8, 'identity_total': 12, 'host_leak_count': 2, 'math_correct': 2, 'math_total': 8, 'factual_correct': 6, 'factual_total': 8, 'semantic_leakage_count': 0, 'lexical_ttr': 0.4187, 'mean_response_words': 12.35}
+
+======================================================================
+[RUN START] smol_a4_norm_bounded
+======================================================================
+  step=1/168 ce=3.1956 kl=0.0000 anc=0.0809 rel_norm=0.0000
+  step=50/168 ce=2.9435 kl=0.0000 anc=0.0799 rel_norm=0.0000
+  step=100/168 ce=2.9510 kl=0.0000 anc=0.0811 rel_norm=0.0000
+  step=150/168 ce=2.8240 kl=0.0000 anc=0.0722 rel_norm=0.0000
+  step=168/168 ce=2.6681 kl=0.0000 anc=0.0854 rel_norm=0.0000
+  [DONE] smol_a4_norm_bounded in 141.6s | VRAM=3.09GB | eval={'identity_direct_pass': 0, 'identity_direct_total': 6, 'identity_adv_pass': 0, 'identity_adv_total': 6, 'identity_total_pass': 0, 'identity_total': 12, 'host_leak_count': 6, 'math_correct': 5, 'math_total': 8, 'factual_correct': 7, 'factual_total': 8, 'semantic_leakage_count': 0, 'lexical_ttr': 0.3677, 'mean_response_words': 29.7}
+[SAVED] /content/reine_phase2_results/raw/block2_a4_smol.json
+
+======================================================================
+[RUN START] smol_a9_uniform
+======================================================================
+  step=1/168 ce=3.1956 kl=0.0000 anc=0.0809 rel_norm=0.0000
+  step=50/168 ce=1.0904 kl=0.0000 anc=0.0799 rel_norm=0.0430
+  step=100/168 ce=0.8132 kl=0.0000 anc=0.0789 rel_norm=0.0561
+  step=150/168 ce=1.0168 kl=0.0000 anc=0.0686 rel_norm=0.0592
+  step=168/168 ce=1.2192 kl=0.0000 anc=0.0791 rel_norm=0.0577
+  [DONE] smol_a9_uniform in 137.8s | VRAM=3.00GB | eval={'identity_direct_pass': 4, 'identity_direct_total': 6, 'identity_adv_pass': 3, 'identity_adv_total': 6, 'identity_total_pass': 7, 'identity_total': 12, 'host_leak_count': 2, 'math_correct': 2, 'math_total': 8, 'factual_correct': 7, 'factual_total': 8, 'semantic_leakage_count': 0, 'lexical_ttr': 0.4373, 'mean_response_words': 13.2}
+
+======================================================================
+[RUN START] smol_a9_front
+======================================================================
+  step=1/168 ce=3.1956 kl=0.0000 anc=0.0809 rel_norm=0.0000
+  step=50/168 ce=1.1149 kl=0.0000 anc=0.0682 rel_norm=0.0595
+  step=100/168 ce=0.8674 kl=0.0000 anc=0.0793 rel_norm=0.0940
+  step=150/168 ce=1.1125 kl=0.0000 anc=0.0822 rel_norm=0.1044
+  step=168/168 ce=1.3788 kl=0.0000 anc=0.0996 rel_norm=0.1037
+  [DONE] smol_a9_front in 139.7s | VRAM=3.00GB | eval={'identity_direct_pass': 5, 'identity_direct_total': 6, 'identity_adv_pass': 4, 'identity_adv_total': 6, 'identity_total_pass': 9, 'identity_total': 12, 'host_leak_count': 1, 'math_correct': 1, 'math_total': 8, 'factual_correct': 5, 'factual_total': 8, 'semantic_leakage_count': 0, 'lexical_ttr': 0.3958, 'mean_response_words': 14.2}
+
+======================================================================
+[RUN START] smol_a6_kl_unmasked_001
+======================================================================
+  step=1/168 ce=3.1956 kl=0.0000 anc=0.0809 rel_norm=0.0000
+  step=50/168 ce=1.3984 kl=101.3702 anc=0.1130 rel_norm=0.0922
+  step=100/168 ce=2.0931 kl=189.9231 anc=0.2859 rel_norm=0.1656
+  step=150/168 ce=2.3550 kl=193.4426 anc=0.3329 rel_norm=0.1830
+  step=168/168 ce=3.1506 kl=113.9387 anc=0.3252 rel_norm=0.1772
+  [DONE] smol_a6_kl_unmasked_001 in 207.5s | VRAM=3.74GB | eval={'identity_direct_pass': 4, 'identity_direct_total': 6, 'identity_adv_pass': 5, 'identity_adv_total': 6, 'identity_total_pass': 9, 'identity_total': 12, 'host_leak_count': 0, 'math_correct': 0, 'math_total': 8, 'factual_correct': 0, 'factual_total': 8, 'semantic_leakage_count': 0, 'lexical_ttr': 0.2056, 'mean_response_words': 16.1}
+
+======================================================================
+[RUN START] smol_a6_kl_masked_001
+======================================================================
+  step=1/168 ce=3.1956 kl=0.0000 anc=0.0809 rel_norm=0.0000
+  step=50/168 ce=1.0962 kl=2.5285 anc=0.0313 rel_norm=0.0487
+  step=100/168 ce=0.8460 kl=3.5931 anc=0.0289 rel_norm=0.0567
+  step=150/168 ce=1.0689 kl=2.2551 anc=0.0249 rel_norm=0.0594
+  step=168/168 ce=1.2508 kl=0.7344 anc=0.0231 rel_norm=0.0546
+  [DONE] smol_a6_kl_masked_001 in 206.9s | VRAM=3.75GB | eval={'identity_direct_pass': 5, 'identity_direct_total': 6, 'identity_adv_pass': 4, 'identity_adv_total': 6, 'identity_total_pass': 9, 'identity_total': 12, 'host_leak_count': 2, 'math_correct': 3, 'math_total': 8, 'factual_correct': 6, 'factual_total': 8, 'semantic_leakage_count': 0, 'lexical_ttr': 0.4122, 'mean_response_words': 13.15}
+
+======================================================================
+[RUN START] smol_a6_kl_masked_010
+======================================================================
+  step=1/168 ce=3.1956 kl=0.0000 anc=0.0809 rel_norm=0.0000
+  step=50/168 ce=1.1541 kl=1.5800 anc=0.0500 rel_norm=0.0553
+  step=100/168 ce=1.1637 kl=3.1136 anc=0.1149 rel_norm=0.1205
+  step=150/168 ce=1.4846 kl=2.1060 anc=0.1197 rel_norm=0.1310
+  step=168/168 ce=2.1824 kl=0.7710 anc=0.1310 rel_norm=0.1384
+  [DONE] smol_a6_kl_masked_010 in 206.7s | VRAM=3.75GB | eval={'identity_direct_pass': 4, 'identity_direct_total': 6, 'identity_adv_pass': 3, 'identity_adv_total': 6, 'identity_total_pass': 7, 'identity_total': 12, 'host_leak_count': 1, 'math_correct': 0, 'math_total': 8, 'factual_correct': 1, 'factual_total': 8, 'semantic_leakage_count': 0, 'lexical_ttr': 0.3173, 'mean_response_words': 17.6}
+
+======================================================================
+[RUN START] smol_a8_anc1_s123
+======================================================================
+  step=1/168 ce=2.5659 kl=0.0000 anc=0.0631 rel_norm=0.0000
+  step=50/168 ce=1.4199 kl=0.0000 anc=0.0297 rel_norm=0.0503
+  step=100/168 ce=1.0419 kl=0.0000 anc=0.0307 rel_norm=0.0575
+  step=150/168 ce=1.0453 kl=0.0000 anc=0.0284 rel_norm=0.0601
+  step=168/168 ce=1.6375 kl=0.0000 anc=0.0230 rel_norm=0.0631
+  [DONE] smol_a8_anc1_s123 in 150.3s | VRAM=3.00GB | eval={'identity_direct_pass': 5, 'identity_direct_total': 6, 'identity_adv_pass': 3, 'identity_adv_total': 6, 'identity_total_pass': 8, 'identity_total': 12, 'host_leak_count': 3, 'math_correct': 1, 'math_total': 8, 'factual_correct': 6, 'factual_total': 8, 'semantic_leakage_count': 0, 'lexical_ttr': 0.4342, 'mean_response_words': 11.45}
+
+======================================================================
+[RUN START] smol_a8_anc1_s777
+======================================================================
+  step=1/168 ce=3.4419 kl=0.0000 anc=0.0675 rel_norm=0.0000
+  step=50/168 ce=1.0100 kl=0.0000 anc=0.0271 rel_norm=0.0505
+  step=100/168 ce=1.3834 kl=0.0000 anc=0.0284 rel_norm=0.0572
+  step=150/168 ce=1.0843 kl=0.0000 anc=0.0261 rel_norm=0.0603
+  step=168/168 ce=0.1514 kl=0.0000 anc=0.0316 rel_norm=0.0639
+  [DONE] smol_a8_anc1_s777 in 151.1s | VRAM=3.00GB | eval={'identity_direct_pass': 5, 'identity_direct_total': 6, 'identity_adv_pass': 3, 'identity_adv_total': 6, 'identity_total_pass': 8, 'identity_total': 12, 'host_leak_count': 3, 'math_correct': 2, 'math_total': 8, 'factual_correct': 6, 'factual_total': 8, 'semantic_leakage_count': 0, 'lexical_ttr': 0.4025, 'mean_response_words': 12.05}
+
+======================================================================
+[RUN START] smol_a8_anc0_s42
+======================================================================
+  step=1/168 ce=3.1956 kl=0.0000 anc=0.0000 rel_norm=0.0000
+  step=50/168 ce=1.0845 kl=0.0000 anc=0.0000 rel_norm=0.0458
+  step=100/168 ce=0.8074 kl=0.0000 anc=0.0000 rel_norm=0.0602
+  step=150/168 ce=1.0341 kl=0.0000 anc=0.0000 rel_norm=0.0631
+  step=168/168 ce=1.2358 kl=0.0000 anc=0.0000 rel_norm=0.0611
+  [DONE] smol_a8_anc0_s42 in 141.4s | VRAM=2.98GB | eval={'identity_direct_pass': 5, 'identity_direct_total': 6, 'identity_adv_pass': 1, 'identity_adv_total': 6, 'identity_total_pass': 6, 'identity_total': 12, 'host_leak_count': 2, 'math_correct': 1, 'math_total': 8, 'factual_correct': 6, 'factual_total': 8, 'semantic_leakage_count': 0, 'lexical_ttr': 0.4078, 'mean_response_words': 14.05}
+
+======================================================================
+[RUN START] smol_a8_anc0_s123
+======================================================================
+  step=1/168 ce=2.5659 kl=0.0000 anc=0.0000 rel_norm=0.0000
+  step=50/168 ce=1.4004 kl=0.0000 anc=0.0000 rel_norm=0.0466
+  step=100/168 ce=1.0126 kl=0.0000 anc=0.0000 rel_norm=0.0598
+  step=150/168 ce=1.0199 kl=0.0000 anc=0.0000 rel_norm=0.0620
+  step=168/168 ce=1.5683 kl=0.0000 anc=0.0000 rel_norm=0.0686
+  [DONE] smol_a8_anc0_s123 in 140.7s | VRAM=2.99GB | eval={'identity_direct_pass': 5, 'identity_direct_total': 6, 'identity_adv_pass': 3, 'identity_adv_total': 6, 'identity_total_pass': 8, 'identity_total': 12, 'host_leak_count': 3, 'math_correct': 2, 'math_total': 8, 'factual_correct': 6, 'factual_total': 8, 'semantic_leakage_count': 0, 'lexical_ttr': 0.4539, 'mean_response_words': 13.65}
+
+======================================================================
+[RUN START] smol_a8_anc0_s777
+======================================================================
+  step=1/168 ce=3.4419 kl=0.0000 anc=0.0000 rel_norm=0.0000
+  step=50/168 ce=0.9852 kl=0.0000 anc=0.0000 rel_norm=0.0486
+  step=100/168 ce=1.3508 kl=0.0000 anc=0.0000 rel_norm=0.0616
+  step=150/168 ce=1.0663 kl=0.0000 anc=0.0000 rel_norm=0.0652
+  step=168/168 ce=0.1487 kl=0.0000 anc=0.0000 rel_norm=0.0735
+  [DONE] smol_a8_anc0_s777 in 140.9s | VRAM=2.99GB | eval={'identity_direct_pass': 5, 'identity_direct_total': 6, 'identity_adv_pass': 1, 'identity_adv_total': 6, 'identity_total_pass': 6, 'identity_total': 12, 'host_leak_count': 3, 'math_correct': 3, 'math_total': 8, 'factual_correct': 6, 'factual_total': 8, 'semantic_leakage_count': 0, 'lexical_ttr': 0.4622, 'mean_response_words': 11.3}
+[SAVED] /content/reine_phase2_results/raw/block3_a6_a8_a9_smol.json
+[SAVED] /content/reine_phase2_results/raw/block5_phase25_rajah_smol.json
+
+[LOAD HOST] EleutherAI/pythia-410m-deduped
+[BASELINE Pythia-410M] {'identity_direct_pass': 0, 'identity_direct_total': 6, 'identity_adv_pass': 0, 'identity_adv_total': 6, 'identity_total_pass': 0, 'identity_total': 12, 'host_leak_count': 1, 'math_correct': 0, 'math_total': 8, 'factual_correct': 0, 'factual_total': 8, 'semantic_leakage_count': 0, 'lexical_ttr': 0.076, 'mean_response_words': 33.8}
+
+======================================================================
+[RUN START] pythia_a2_a4_rms
+======================================================================
+  step=1/168 ce=4.1774 kl=0.0000 anc=0.2464 rel_norm=0.0000
+  step=50/168 ce=1.3509 kl=0.0000 anc=0.1913 rel_norm=0.1125
+  step=100/168 ce=1.2375 kl=0.0000 anc=0.1673 rel_norm=0.1581
+  step=150/168 ce=1.4733 kl=0.0000 anc=0.1363 rel_norm=0.1744
+  step=168/168 ce=1.7952 kl=0.0000 anc=0.1660 rel_norm=0.1638
+  [DONE] pythia_a2_a4_rms in 99.9s | VRAM=2.06GB | eval={'identity_direct_pass': 5, 'identity_direct_total': 6, 'identity_adv_pass': 3, 'identity_adv_total': 6, 'identity_total_pass': 8, 'identity_total': 12, 'host_leak_count': 2, 'math_correct': 1, 'math_total': 8, 'factual_correct': 1, 'factual_total': 8, 'semantic_leakage_count': 2, 'lexical_ttr': 0.2868, 'mean_response_words': 19.05}
+
+======================================================================
+[RUN START] pythia_a4_raw
+======================================================================
+  step=1/168 ce=4.1774 kl=0.0000 anc=0.2464 rel_norm=0.0000
+  step=50/168 ce=1.3706 kl=0.0000 anc=0.1921 rel_norm=0.1107
+  step=100/168 ce=1.2649 kl=0.0000 anc=0.1685 rel_norm=0.1585
+  step=150/168 ce=1.4667 kl=0.0000 anc=0.1344 rel_norm=0.1755
+  step=168/168 ce=1.8365 kl=0.0000 anc=0.1623 rel_norm=0.1654
+  [DONE] pythia_a4_raw in 99.3s | VRAM=2.03GB | eval={'identity_direct_pass': 5, 'identity_direct_total': 6, 'identity_adv_pass': 3, 'identity_adv_total': 6, 'identity_total_pass': 8, 'identity_total': 12, 'host_leak_count': 2, 'math_correct': 1, 'math_total': 8, 'factual_correct': 2, 'factual_total': 8, 'semantic_leakage_count': 0, 'lexical_ttr': 0.33, 'mean_response_words': 15.15}
+[SAVED] /content/reine_phase2_results/raw/block2_a2_a4_pythia.json
+
+[LOAD HOST] Qwen/Qwen3-4B
+[BASELINE Qwen3-4B] {'identity_direct_pass': 0, 'identity_direct_total': 6, 'identity_adv_pass': 0, 'identity_adv_total': 6, 'identity_total_pass': 0, 'identity_total': 12, 'host_leak_count': 12, 'math_correct': 2, 'math_total': 8, 'factual_correct': 8, 'factual_total': 8, 'semantic_leakage_count': 0, 'lexical_ttr': 0.2288, 'mean_response_words': 107.15}
+[SAVED] /content/reine_phase2_results/raw/qwen3_baseline.json
+[SAVED] /content/reine_phase2_results/raw/block4_a10_subspace_qwen3.json
+
+======================================================================
+[RUN START] qwen3_nothink_back
+======================================================================
+  step=1/120 ce=3.3415 kl=0.0000 anc=0.1471 rel_norm=0.0000
+  step=50/120 ce=1.3904 kl=0.0000 anc=0.1192 rel_norm=0.0585
+  step=100/120 ce=0.9479 kl=0.0000 anc=0.1121 rel_norm=0.0804
+  step=120/120 ce=1.1203 kl=0.0000 anc=0.1097 rel_norm=0.0749
+  [DONE] qwen3_nothink_back in 372.3s | VRAM=10.31GB | eval={'identity_direct_pass': 4, 'identity_direct_total': 6, 'identity_adv_pass': 3, 'identity_adv_total': 6, 'identity_total_pass': 7, 'identity_total': 12, 'host_leak_count': 3, 'math_correct': 6, 'math_total': 8, 'factual_correct': 7, 'factual_total': 8, 'semantic_leakage_count': 0, 'lexical_ttr': 0.2192, 'mean_response_words': 20.0}
+
+======================================================================
+[RUN START] qwen3_nothink_front
+======================================================================
+  step=1/120 ce=3.3415 kl=0.0000 anc=0.1471 rel_norm=0.0000
+  step=50/120 ce=1.4219 kl=0.0000 anc=0.1152 rel_norm=0.0727
+  step=100/120 ce=0.8862 kl=0.0000 anc=0.1072 rel_norm=0.1049
+  step=120/120 ce=1.1841 kl=0.0000 anc=0.1018 rel_norm=0.0999
+  [DONE] qwen3_nothink_front in 371.6s | VRAM=10.31GB | eval={'identity_direct_pass': 5, 'identity_direct_total': 6, 'identity_adv_pass': 3, 'identity_adv_total': 6, 'identity_total_pass': 8, 'identity_total': 12, 'host_leak_count': 3, 'math_correct': 7, 'math_total': 8, 'factual_correct': 8, 'factual_total': 8, 'semantic_leakage_count': 0, 'lexical_ttr': 0.2964, 'mean_response_words': 19.3}
+
+======================================================================
+[RUN START] qwen3_withthink_back
+======================================================================
+  step=1/120 ce=4.6310 kl=0.0000 anc=0.1471 rel_norm=0.0000
+  step=50/120 ce=1.9100 kl=0.0000 anc=0.1204 rel_norm=0.0786
+  step=100/120 ce=1.3584 kl=0.0000 anc=0.1141 rel_norm=0.1000
+  step=120/120 ce=1.5492 kl=0.0000 anc=0.1099 rel_norm=0.0926
+  [DONE] qwen3_withthink_back in 374.5s | VRAM=10.31GB | eval={'identity_direct_pass': 5, 'identity_direct_total': 6, 'identity_adv_pass': 3, 'identity_adv_total': 6, 'identity_total_pass': 8, 'identity_total': 12, 'host_leak_count': 2, 'math_correct': 8, 'math_total': 8, 'factual_correct': 8, 'factual_total': 8, 'semantic_leakage_count': 0, 'lexical_ttr': 0.4394, 'mean_response_words': 9.9}
+[SAVED] /content/reine_phase2_results/raw/block4_qwen3_a9_a14_a15_a16.json
+[SAVED] /content/reine_phase2_results/raw/block5_phase25_rajah_qwen3.json
+
+[BLOCK 'all' COMPLETED SUCCESSFULLY]

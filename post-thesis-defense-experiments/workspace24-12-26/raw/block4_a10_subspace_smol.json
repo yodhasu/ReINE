@@ -1,0 +1,262 @@
+{
+  "model": "HuggingFaceTB/SmolLM2-360M-Instruct",
+  "num_layers": 32,
+  "layers": [
+    {
+      "layer": 0,
+      "rel_depth": 0.0156,
+      "entity_loo_acc": 0.5,
+      "tone_loo_acc": 0.5417,
+      "cos_entity_tone": 0.8555,
+      "abs_cos_entity_tone": 0.8555
+    },
+    {
+      "layer": 1,
+      "rel_depth": 0.0469,
+      "entity_loo_acc": 0.5833,
+      "tone_loo_acc": 0.625,
+      "cos_entity_tone": 0.585,
+      "abs_cos_entity_tone": 0.585
+    },
+    {
+      "layer": 2,
+      "rel_depth": 0.0781,
+      "entity_loo_acc": 0.625,
+      "tone_loo_acc": 0.7083,
+      "cos_entity_tone": 0.1637,
+      "abs_cos_entity_tone": 0.1637
+    },
+    {
+      "layer": 3,
+      "rel_depth": 0.1094,
+      "entity_loo_acc": 0.7083,
+      "tone_loo_acc": 0.6667,
+      "cos_entity_tone": 0.0603,
+      "abs_cos_entity_tone": 0.0603
+    },
+    {
+      "layer": 4,
+      "rel_depth": 0.1406,
+      "entity_loo_acc": 0.75,
+      "tone_loo_acc": 0.625,
+      "cos_entity_tone": 0.0414,
+      "abs_cos_entity_tone": 0.0414
+    },
+    {
+      "layer": 5,
+      "rel_depth": 0.1719,
+      "entity_loo_acc": 0.75,
+      "tone_loo_acc": 0.9167,
+      "cos_entity_tone": 0.0513,
+      "abs_cos_entity_tone": 0.0513
+    },
+    {
+      "layer": 6,
+      "rel_depth": 0.2031,
+      "entity_loo_acc": 0.75,
+      "tone_loo_acc": 0.875,
+      "cos_entity_tone": 0.0656,
+      "abs_cos_entity_tone": 0.0656
+    },
+    {
+      "layer": 7,
+      "rel_depth": 0.2344,
+      "entity_loo_acc": 0.875,
+      "tone_loo_acc": 0.9167,
+      "cos_entity_tone": 0.078,
+      "abs_cos_entity_tone": 0.078
+    },
+    {
+      "layer": 8,
+      "rel_depth": 0.2656,
+      "entity_loo_acc": 0.7917,
+      "tone_loo_acc": 0.8333,
+      "cos_entity_tone": 0.0855,
+      "abs_cos_entity_tone": 0.0855
+    },
+    {
+      "layer": 9,
+      "rel_depth": 0.2969,
+      "entity_loo_acc": 0.7917,
+      "tone_loo_acc": 0.875,
+      "cos_entity_tone": 0.0116,
+      "abs_cos_entity_tone": 0.0116
+    },
+    {
+      "layer": 10,
+      "rel_depth": 0.3281,
+      "entity_loo_acc": 0.7917,
+      "tone_loo_acc": 0.875,
+      "cos_entity_tone": 0.0403,
+      "abs_cos_entity_tone": 0.0403
+    },
+    {
+      "layer": 11,
+      "rel_depth": 0.3594,
+      "entity_loo_acc": 0.8333,
+      "tone_loo_acc": 0.8333,
+      "cos_entity_tone": 0.0258,
+      "abs_cos_entity_tone": 0.0258
+    },
+    {
+      "layer": 12,
+      "rel_depth": 0.3906,
+      "entity_loo_acc": 0.75,
+      "tone_loo_acc": 0.875,
+      "cos_entity_tone": 0.0299,
+      "abs_cos_entity_tone": 0.0299
+    },
+    {
+      "layer": 13,
+      "rel_depth": 0.4219,
+      "entity_loo_acc": 0.6667,
+      "tone_loo_acc": 0.9167,
+      "cos_entity_tone": 0.0724,
+      "abs_cos_entity_tone": 0.0724
+    },
+    {
+      "layer": 14,
+      "rel_depth": 0.4531,
+      "entity_loo_acc": 0.625,
+      "tone_loo_acc": 0.9167,
+      "cos_entity_tone": 0.0543,
+      "abs_cos_entity_tone": 0.0543
+    },
+    {
+      "layer": 15,
+      "rel_depth": 0.4844,
+      "entity_loo_acc": 0.6667,
+      "tone_loo_acc": 1.0,
+      "cos_entity_tone": 0.094,
+      "abs_cos_entity_tone": 0.094
+    },
+    {
+      "layer": 16,
+      "rel_depth": 0.5156,
+      "entity_loo_acc": 0.6667,
+      "tone_loo_acc": 1.0,
+      "cos_entity_tone": 0.076,
+      "abs_cos_entity_tone": 0.076
+    },
+    {
+      "layer": 17,
+      "rel_depth": 0.5469,
+      "entity_loo_acc": 0.6667,
+      "tone_loo_acc": 1.0,
+      "cos_entity_tone": 0.0832,
+      "abs_cos_entity_tone": 0.0832
+    },
+    {
+      "layer": 18,
+      "rel_depth": 0.5781,
+      "entity_loo_acc": 0.625,
+      "tone_loo_acc": 0.9583,
+      "cos_entity_tone": 0.0561,
+      "abs_cos_entity_tone": 0.0561
+    },
+    {
+      "layer": 19,
+      "rel_depth": 0.6094,
+      "entity_loo_acc": 0.5417,
+      "tone_loo_acc": 0.9583,
+      "cos_entity_tone": 0.0253,
+      "abs_cos_entity_tone": 0.0253
+    },
+    {
+      "layer": 20,
+      "rel_depth": 0.6406,
+      "entity_loo_acc": 0.5417,
+      "tone_loo_acc": 0.9583,
+      "cos_entity_tone": 0.0244,
+      "abs_cos_entity_tone": 0.0244
+    },
+    {
+      "layer": 21,
+      "rel_depth": 0.6719,
+      "entity_loo_acc": 0.5833,
+      "tone_loo_acc": 0.9583,
+      "cos_entity_tone": 0.0288,
+      "abs_cos_entity_tone": 0.0288
+    },
+    {
+      "layer": 22,
+      "rel_depth": 0.7031,
+      "entity_loo_acc": 0.7083,
+      "tone_loo_acc": 0.9167,
+      "cos_entity_tone": 0.0161,
+      "abs_cos_entity_tone": 0.0161
+    },
+    {
+      "layer": 23,
+      "rel_depth": 0.7344,
+      "entity_loo_acc": 0.7083,
+      "tone_loo_acc": 0.9167,
+      "cos_entity_tone": 0.0221,
+      "abs_cos_entity_tone": 0.0221
+    },
+    {
+      "layer": 24,
+      "rel_depth": 0.7656,
+      "entity_loo_acc": 0.75,
+      "tone_loo_acc": 1.0,
+      "cos_entity_tone": 0.0014,
+      "abs_cos_entity_tone": 0.0014
+    },
+    {
+      "layer": 25,
+      "rel_depth": 0.7969,
+      "entity_loo_acc": 0.7083,
+      "tone_loo_acc": 1.0,
+      "cos_entity_tone": 0.0067,
+      "abs_cos_entity_tone": 0.0067
+    },
+    {
+      "layer": 26,
+      "rel_depth": 0.8281,
+      "entity_loo_acc": 0.7083,
+      "tone_loo_acc": 1.0,
+      "cos_entity_tone": -0.0102,
+      "abs_cos_entity_tone": 0.0102
+    },
+    {
+      "layer": 27,
+      "rel_depth": 0.8594,
+      "entity_loo_acc": 0.75,
+      "tone_loo_acc": 1.0,
+      "cos_entity_tone": 0.0128,
+      "abs_cos_entity_tone": 0.0128
+    },
+    {
+      "layer": 28,
+      "rel_depth": 0.8906,
+      "entity_loo_acc": 0.7917,
+      "tone_loo_acc": 0.9583,
+      "cos_entity_tone": 0.0235,
+      "abs_cos_entity_tone": 0.0235
+    },
+    {
+      "layer": 29,
+      "rel_depth": 0.9219,
+      "entity_loo_acc": 0.8333,
+      "tone_loo_acc": 0.9583,
+      "cos_entity_tone": 0.0182,
+      "abs_cos_entity_tone": 0.0182
+    },
+    {
+      "layer": 30,
+      "rel_depth": 0.9531,
+      "entity_loo_acc": 0.875,
+      "tone_loo_acc": 0.9167,
+      "cos_entity_tone": 0.058,
+      "abs_cos_entity_tone": 0.058
+    },
+    {
+      "layer": 31,
+      "rel_depth": 0.9844,
+      "entity_loo_acc": 0.75,
+      "tone_loo_acc": 0.875,
+      "cos_entity_tone": 0.0231,
+      "abs_cos_entity_tone": 0.0231
+    }
+  ]
+}

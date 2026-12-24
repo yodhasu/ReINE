@@ -13,7 +13,7 @@ This document briefs AI agents and human collaborators on the **ReINE (Residual 
   $$\tilde{h}^{(\ell)} = h^{(\ell)} + s^{(\ell)} \cdot f_{\theta^{(\ell)}}(h^{(\ell)})$$
   where $f_{\theta^{(\ell)}}(h) = \gamma^{(\ell)} W_{\text{up}}^{(\ell)}(W_{\text{down}}^{(\ell)}(\text{Dropout}(h)))$ is a bottleneck projection ($r \ll d$, $W_{\text{up}}$ zero-initialized so training starts at the host model) and $s^{(\ell)}$ is a learnable per-layer scale initialized near `1.0`.
 - **Origin & Authors:** Undergraduate thesis at BINUS University (accepted & presented at **ICIMTECH 2026**) by Alethea Agung Yodha Pratama, Collin Kliveson, Azka Dhafin Elhan, and Hidayaturrahman.
-- **External Research Diary (Notion):** Informal post-defense diary documenting ablations and self-debunking: `https://app.notion.com/p/ReINE-Research-Diary-3a2a0a92519c806481a3dc4f3cf95c46`
+- **Research Documentation:** All post-defense research logs, ablation ledgers, and rendered PDF reports live directly in this repository (Notion diary retired): start with [`TIMELINE.md`](TIMELINE.md) and the workspace reports under `post-thesis-defense-experiments/`.
 
 ---
 
@@ -60,7 +60,11 @@ Do **not** treat the published ICIMTECH 2026 paper as the final word. Post-defen
 - `workspace18-07-26/orkspace/` — RunPod A40 runs testing KL-mid toxicity, no-anchor ablation, 5-each multi-band, and Lower-5+CoT recreation.
 - `workspace19-07-26/orkspace/` — RunPod A40 runs testing `include_think=False` (`5-each-nothink`, `nothinkhice`, `nothinklowce`) and `onlyanchor`.
 - `workspace07-09-26/` — Local RTX 4060 (8 GB) study porting ReINE to `SmolLM2-135M-Instruct` (30 layers) and running $S_3$ permutation state-tracking interpretability (probing + activation patching + composed persona+task circuit test). Contains `RESEARCH-REPORT-smollm2-vanilla-vs-reine.md`, `RESEARCH-LOG-narrative.md`, `REVIEW-ANSWERS-11-questions.md`, `report_tables.md`, and `scripts/s3/`.
-- `workspace08-12-26/` — **Active Pillar 1 workspace:** Model-agnostic, Transformer-general, scale-invariant redesign of `adapter.py`, `train_adapter.py`, and `chat_adapter.py` (has its own local `AGENTS.md`).
+- `workspace08-12-26/` — **Pillar 1 workspace (completed & promoted to root):** Model-agnostic, Transformer-general, scale-invariant redesign of `adapter.py`, `train_adapter.py`, and `chat_adapter.py` (`MODEL_AGNOSTIC_REINE_REPORT.pdf`).
+- `workspace12-12-26/` — **Pillar 2/3 planning workspace:** 18-item assumptions & hypotheses ledger (`ASSUMPTIONS_AND_HYPOTHESES.md`) and Contrastive Vibe Loss design spec (`VIBE_LOSS_AND_CLAMPED_CE_DESIGN.md`).
+- `workspace24-12-26/` — **Phase 2 empirical results (results-only):** 12 raw JSONs, Colab logs, charts, and `PHASE2_ABLATION_REPORT.{md,pdf}` testing A1–A16 + Phase 2.5 Rajah/Kamea null result (`scripts/run_phase2_colab.py`).
+- `workspace24-12-26-pillar3/` — **Pillar 3 surgical control results (results-only):** 7 raw JSONs, Colab logs, charts, and `PILLAR3_REPORT.{md,pdf}` verifying fixed `norm_bounded`, Contrastive Vibe Loss A/B, and the **Binary Runtime Gating (`gate_fn`) breakthrough** (`scripts/run_pillar3_colab.py`).
+- `scripts/` — Reusable Colab automation suites (`run_phase2_colab.py`, `run_pillar3_colab.py`, `run_qwen3_vibe_fixup.py`).
 
 ---
 

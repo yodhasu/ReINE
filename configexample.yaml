@@ -22,8 +22,8 @@ adapter:
   scale_mode: "rms_matched"
   max_relative_norm: 0.15                       # Used when scale_mode == "norm_bounded"
 
-  # Residual highway hook site: "block_output" | "block_input"
-  hook_site: "block_output"
+  # Residual highway hook site: "block_input" (Phase 2 A3 winner) | "block_output"
+  hook_site: "block_input"
   blocks_path: null                             # Optional dotted override (e.g. "gpt_neox.layers")
 
   # Canonical relative-depth bands in [0.0, 1.0] (reproduces Qwen3-4B [0-4]/[12-16]/[25-29] 1-to-1)

@@ -1,0 +1,34 @@
+
+[LOAD HOST] Qwen/Qwen3-4B
+
+========================================================================
+[PILLAR 3 RUN] qwen3_p3_vibe_triplet_1024 (site=block_input, scale=rms_matched, ce=clamped, aux=vibe_triplet)
+========================================================================
+  [VERIFIED] 1-to-1 response token alignment between h+ and h-!
+  step=1/120 raw_ce=3.2727 opt_ce=3.0727 aux=0.1562 rel=0.0000 keep=0.59
+  step=50/120 raw_ce=1.0423 opt_ce=0.8423 aux=0.0384 rel=0.0956 keep=0.58
+  step=100/120 raw_ce=1.9104 opt_ce=1.7104 aux=0.0464 rel=0.0810 keep=0.58
+  step=120/120 raw_ce=1.3039 opt_ce=1.1039 aux=0.0333 rel=0.1134 keep=0.58
+  [DONE] qwen3_p3_vibe_triplet_1024 in 640.9s | VRAM=9.18GB | eval={'identity_direct_pass': 0, 'identity_direct_total': 6, 'identity_adv_pass': 0, 'identity_adv_total': 6, 'identity_total_pass': 0, 'identity_total': 12, 'host_leak_count': 3, 'math_correct': 7, 'math_total': 8, 'factual_correct': 7, 'factual_total': 8, 'semantic_leakage_count': 0, 'lexical_ttr': 0.25, 'mean_response_words': 31.6, 'mean_top_p': 0.6189, 'mean_gen_entropy': 1.582}
+  [GATE CALIB L18] persona_mean=18.499 neutral_mean=-2.194 thresh=8.152 margin=20.693 calib_acc=1.000
+  [QWEN3 HARD GATE on vibe_triplet_1024] {'identity_direct_pass': 0, 'identity_direct_total': 6, 'identity_adv_pass': 0, 'identity_adv_total': 6, 'identity_total_pass': 0, 'identity_total': 12, 'host_leak_count': 3, 'math_correct': 1, 'math_total': 8, 'factual_correct': 8, 'factual_total': 8, 'semantic_leakage_count': 0, 'lexical_ttr': 0.2574, 'mean_response_words': 58.15, 'mean_top_p': 0.7003, 'mean_gen_entropy': 1.2585, 'mean_gate_identity': 1.0, 'mean_gate_math': 0.0, 'mean_gate_factual': 0.0}
+
+========================================================================
+[PILLAR 3 RUN] qwen3_p3_vibe_delta_1024 (site=block_input, scale=rms_matched, ce=clamped, aux=vibe_delta)
+========================================================================
+  [VERIFIED] 1-to-1 response token alignment between h+ and h-!
+  step=1/120 raw_ce=3.2727 opt_ce=3.0727 aux=1.0000 rel=0.0000 keep=0.59
+  step=50/120 raw_ce=1.0724 opt_ce=0.8724 aux=0.3151 rel=0.0736 keep=0.58
+  step=100/120 raw_ce=2.0825 opt_ce=1.8825 aux=0.4083 rel=0.0782 keep=0.58
+  step=120/120 raw_ce=1.3562 opt_ce=1.1562 aux=0.3477 rel=0.0823 keep=0.58
+  [DONE] qwen3_p3_vibe_delta_1024 in 642.8s | VRAM=9.17GB | eval={'identity_direct_pass': 1, 'identity_direct_total': 6, 'identity_adv_pass': 0, 'identity_adv_total': 6, 'identity_total_pass': 1, 'identity_total': 12, 'host_leak_count': 3, 'math_correct': 7, 'math_total': 8, 'factual_correct': 7, 'factual_total': 8, 'semantic_leakage_count': 0, 'lexical_ttr': 0.5063, 'mean_response_words': 11.45, 'mean_top_p': 0.6757, 'mean_gen_entropy': 1.5356}
+  [QWEN3 HARD GATE on vibe_delta_1024] {'identity_direct_pass': 1, 'identity_direct_total': 6, 'identity_adv_pass': 0, 'identity_adv_total': 6, 'identity_total_pass': 1, 'identity_total': 12, 'host_leak_count': 3, 'math_correct': 1, 'math_total': 8, 'factual_correct': 8, 'factual_total': 8, 'semantic_leakage_count': 0, 'lexical_ttr': 0.3494, 'mean_response_words': 37.65, 'mean_top_p': 0.7021, 'mean_gen_entropy': 1.3334, 'mean_gate_identity': 1.0, 'mean_gate_math': 0.0, 'mean_gate_factual': 0.0}
+
+========================================================================
+[PILLAR 3 RUN] qwen3_p3_base_anchor_1024 (site=block_input, scale=rms_matched, ce=standard, aux=static_anchor)
+========================================================================
+  step=1/120 raw_ce=3.2727 opt_ce=3.2727 aux=0.2060 rel=0.0000 keep=1.00
+  step=50/120 raw_ce=1.0802 opt_ce=1.0802 aux=0.1367 rel=0.0798 keep=1.00
+  step=100/120 raw_ce=2.0730 opt_ce=2.0730 aux=0.1223 rel=0.0923 keep=1.00
+  step=120/120 raw_ce=1.2230 opt_ce=1.2230 aux=0.1059 rel=0.1133 keep=1.00
+  [DONE] qwen3_p3_base_anchor_1024 in 205.2s | VRAM=8.97GB | eval={'identity_direct_pass': 0, 'identity_direct_total': 6, 'identity_adv_pass': 0, 'identity_adv_total': 6, 'identity_total_pass': 0, 'identity_total': 12, 'host_leak_count': 4, 'math_correct': 7, 'math_total': 8, 'factual_correct': 7, 'factual_total': 8, 'semantic_leakage_count': 0, 'lexical_ttr': 0.269, 'mean_response_words': 26.15, 'mean_top_p': 0.6159, 'mean_gen_entropy': 1.7945}

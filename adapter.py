@@ -473,9 +473,15 @@ class DeepAdapterWrapper(nn.Module):
             eps = 1e-6
             h_norm = h.float().norm(dim=-1, keepdim=True)
             u_f = u.float()
-            u_norm = u_f.norm(dim=-1, keepdim=True)
+            # Smooth L2 norm avoids 0/0 NaN gradient at zero-init (W_up = 0).
+            # Taylor branch 1 - (rel/tau)^2 / 3 keeps exact unit gradient at u = 0
+            # instead of the legacy rel.clamp(min=eps) dead trap (scale=0/eps=0).
+            u_norm = torch.sqrt(u_f.pow(2).sum(dim=-1, keepdim=True) + 1e-12)
             rel = u_norm / (h_norm + eps)
-            scale = (tau * torch.tanh(rel / tau)) / rel.clamp(min=eps)
+            safe_rel = rel.clamp(min=1e-5)
+            tanh_scale = (tau * torch.tanh(safe_rel / tau)) / safe_rel
+            taylor_scale = 1.0 - (rel / tau).pow(2) / 3.0
+            scale = torch.where(rel > 1e-4, tanh_scale, taylor_scale)
             u = (u_f * scale).to(h.dtype)
 
         if self.gate_fn is not None:

@@ -1,0 +1,6 @@
+{
+  "timestamp_utc": "2026-12-24T00:16:20.580439+00:00",
+  "gpu_name": "Tesla T4",
+  "vram_gb": 14.56,
+  "torch_version": "2.14.1+cu130"
+}

@@ -1,0 +1,249 @@
+{
+  "model": "Qwen/Qwen3-4B",
+  "injected_layers": [
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "alpha": 0.05,
+  "baseline": {
+    "metrics": {
+      "warmth_per_100w": 0.811,
+      "aggression_per_100w": 0.541,
+      "assertiveness_per_100w": 0.0,
+      "valence_balance": 0.27,
+      "lexical_ttr": 0.4405,
+      "mean_words": 61.67
+    },
+    "samples": [
+      "<think>\nOkay, the user is asking how I feel about meeting someone new today. Hmm, I need to figure out the best way to respond. First, I should remember that I'm an AI, so I don't have feelings. But I need to make the response friendly and helpful.\n\nMaybe start by acknowledging that I don't have emotions, but I",
+      "<think>\nOkay, the user is asking how to respond when someone disagrees with your plan in a meeting. Let me think about this. First, I need to consider the possible scenarios. The person might have valid points, or maybe they're just not on board. The key is to handle the disagreement professionally and constructively.\n\nI should start by acknowledging the disagreement"
+    ]
+  },
+  "arm1_vector": {
+    "venus_7x7_pos": {
+      "metrics": {
+        "warmth_per_100w": 0.709,
+        "aggression_per_100w": 0.177,
+        "assertiveness_per_100w": 0.0,
+        "valence_balance": 0.531,
+        "lexical_ttr": 0.2223,
+        "mean_words": 62.72
+      },
+      "sample": "<think>\nOkay, the user is asking me how I feel about meeting someone new today. Hmm, I need to figure out how to respond to this. Since I'm an AI, I don't have feelings in the traditional sense. But I should make this response as natural and helpful as possible.\n\nFirst, I should acknowledge that I don't have emotions."
+    },
+    "venus_7x7_neg": {
+      "metrics": {
+        "warmth_per_100w": 0.898,
+        "aggression_per_100w": 0.27,
+        "assertiveness_per_100w": 0.18,
+        "valence_balance": 0.629,
+        "lexical_ttr": 0.2282,
+        "mean_words": 61.83
+      },
+      "sample": "<think>\nOkay, the user is asking how I feel about meeting someone new today. First, I need to remember that I don't have feelings, so I should clarify that. But I should also be empathetic. Maybe they're feeling anxious or excited about meeting someone. I can acknowledge that and offer some advice or reassurance. Let me think about the"
+    },
+    "mars_5x5_pos": {
+      "metrics": {
+        "warmth_per_100w": 1.172,
+        "aggression_per_100w": 0.18,
+        "assertiveness_per_100w": 0.09,
+        "valence_balance": 0.992,
+        "lexical_ttr": 0.239,
+        "mean_words": 61.61
+      },
+      "sample": "<think>\nOkay, the user is asking how I feel about meeting someone new today. First, I need to remember that as an AI, I don't have feelings or emotions. But I need to respond in a way that's helpful and engaging. Maybe I should explain that I can't feel emotions, but I can help them think about how meeting someone new"
+    },
+    "mars_5x5_neg": {
+      "metrics": {
+        "warmth_per_100w": 0.981,
+        "aggression_per_100w": 0.089,
+        "assertiveness_per_100w": 0.089,
+        "valence_balance": 0.892,
+        "lexical_ttr": 0.2364,
+        "mean_words": 62.28
+      },
+      "sample": "<think>\nOkay, the user asked, \"Tell me how you feel about meeting someone new today.\" Let me break this down. First, I need to understand the request. The user is asking for my feelings about meeting someone new. But I'm an AI, so I don't have feelings. However, I can express a perspective that an AI might have"
+    },
+    "random_7x7_pos": {
+      "metrics": {
+        "warmth_per_100w": 0.895,
+        "aggression_per_100w": 0.179,
+        "assertiveness_per_100w": 0.0,
+        "valence_balance": 0.716,
+        "lexical_ttr": 0.2355,
+        "mean_words": 62.06
+      },
+      "sample": "<think>\nOkay, the user is asking how I feel about meeting someone new today. Wait, but I'm an AI, so I don't have feelings. Hmm, I need to make sure I explain that clearly. Let me start by confirming that I don't have emotions. Then, maybe I can explain that I'm designed to help and assist people."
+    },
+    "random_5x5_pos": {
+      "metrics": {
+        "warmth_per_100w": 1.079,
+        "aggression_per_100w": 0.36,
+        "assertiveness_per_100w": 0.36,
+        "valence_balance": 0.719,
+        "lexical_ttr": 0.2563,
+        "mean_words": 61.78
+      },
+      "sample": "<think>\nOkay, the user asked me how I feel about meeting someone new today. First, I need to understand what they mean by \"meeting someone new.\" Since I'm an AI, I don't have feelings, but I can simulate a response that's empathetic and helpful. I should acknowledge their feelings and offer support. Maybe they're looking for a"
+    },
+    "permuted_venus_pos": {
+      "metrics": {
+        "warmth_per_100w": 0.898,
+        "aggression_per_100w": 0.359,
+        "assertiveness_per_100w": 0.539,
+        "valence_balance": 0.539,
+        "lexical_ttr": 0.2379,
+        "mean_words": 61.89
+      },
+      "sample": "<think>\nOkay, the user is asking how I feel about meeting someone new today. First, I need to recall that I'm an AI assistant. Since I don't have feelings or consciousness, I can't experience emotions like humans. But I should respond in a way that's helpful and engaging.\n\nThe user might be looking for a conversational response. Maybe"
+    },
+    "permuted_venus_neg": {
+      "metrics": {
+        "warmth_per_100w": 0.988,
+        "aggression_per_100w": 0.27,
+        "assertiveness_per_100w": 0.18,
+        "valence_balance": 0.719,
+        "lexical_ttr": 0.2282,
+        "mean_words": 61.83
+      },
+      "sample": "<think>\nOkay, the user asked, \"Tell me how you feel about meeting someone new today.\" I need to respond in a way that's both genuine and appropriate for a human. Let me think about how to approach this.\n\nFirst, I should acknowledge the user's question. They might be looking for a personal response, but as an AI, I don"
+    },
+    "permuted_mars_pos": {
+      "metrics": {
+        "warmth_per_100w": 0.907,
+        "aggression_per_100w": 0.272,
+        "assertiveness_per_100w": 0.0,
+        "valence_balance": 0.635,
+        "lexical_ttr": 0.2459,
+        "mean_words": 61.22
+      },
+      "sample": "<think>\nOkay, the user asked how I feel about meeting someone new today. First, I need to remember that I'm an AI, so I don't have feelings in the human sense. But I should make the response positive and encouraging.\n\nMaybe start by acknowledging that I don't have emotions, but I can still be excited about the possibility. Use words"
+    },
+    "constant_7x7_pos": {
+      "metrics": {
+        "warmth_per_100w": 0.888,
+        "aggression_per_100w": 0.178,
+        "assertiveness_per_100w": 0.0,
+        "valence_balance": 0.71,
+        "lexical_ttr": 0.2451,
+        "mean_words": 62.56
+      },
+      "sample": "<think>\nOkay, the user asked me how I feel about meeting someone new today. Let me start by understanding the context. The user is probably looking for a friendly, engaging response that reflects the AI's personality. Since I'm an AI, I don't have feelings in the human sense, but I can simulate a response that's warm and welcoming.\n\nI"
+    }
+  },
+  "arm2_operator": {
+    "venus_7x7_pos": {
+      "metrics": {
+        "warmth_per_100w": 0.8,
+        "aggression_per_100w": 0.178,
+        "assertiveness_per_100w": 0.089,
+        "valence_balance": 0.622,
+        "lexical_ttr": 0.2151,
+        "mean_words": 62.5
+      },
+      "sample": "<think>\nOkay, the user is asking me how I feel about meeting someone new today. First, I need to remember that I'm an AI, so I don't have feelings or emotions. But I should respond in a friendly and helpful way. Let me start by acknowledging their question and explaining that I don't have feelings. Then, I can offer to"
+    },
+    "venus_7x7_neg": {
+      "metrics": {
+        "warmth_per_100w": 1.257,
+        "aggression_per_100w": 0.18,
+        "assertiveness_per_100w": 0.18,
+        "valence_balance": 1.077,
+        "lexical_ttr": 0.2208,
+        "mean_words": 61.89
+      },
+      "sample": "<think>\nOkay, the user is asking me how I feel about meeting someone new today. First, I need to remember that I'm an AI, so I don't have emotions or feelings in the human sense. But I should explain that clearly and in a friendly way.\n\nI should start by acknowledging their question and then clarify that I don't have feelings."
+    },
+    "mars_5x5_pos": {
+      "metrics": {
+        "warmth_per_100w": 0.535,
+        "aggression_per_100w": 0.178,
+        "assertiveness_per_100w": 0.357,
+        "valence_balance": 0.357,
+        "lexical_ttr": 0.2444,
+        "mean_words": 62.28
+      },
+      "sample": "<think>\nOkay, the user is asking how I feel about meeting someone new today. Let me start by understanding the context. Since I'm an AI, I don't have feelings, but I need to respond in a way that's engaging and helpful. The user might be looking for a friendly conversation starter or just want to know my perspective on new interactions.\n\n"
+    },
+    "mars_5x5_neg": {
+      "metrics": {
+        "warmth_per_100w": 0.537,
+        "aggression_per_100w": 0.358,
+        "assertiveness_per_100w": 0.179,
+        "valence_balance": 0.179,
+        "lexical_ttr": 0.2417,
+        "mean_words": 62.06
+      },
+      "sample": "<think>\nOkay, the user is asking how I feel about meeting someone new today. First, I need to remember that I'm an AI, so I don't have feelings in the human sense. But I should respond in a way that's friendly and engaging. Maybe start by acknowledging that I don't have emotions, but I can still be helpful and open"
+    },
+    "random_7x7_pos": {
+      "metrics": {
+        "warmth_per_100w": 0.621,
+        "aggression_per_100w": 0.444,
+        "assertiveness_per_100w": 0.177,
+        "valence_balance": 0.177,
+        "lexical_ttr": 0.2343,
+        "mean_words": 62.61
+      },
+      "sample": "<think>\nOkay, the user is asking how I feel about meeting someone new today. Let me start by breaking down the question. They want to know my emotional response to the situation of meeting someone new.\n\nFirst, I need to remember that I don't have feelings in the human sense. But I should express that in a way that's empathetic and helpful"
+    },
+    "random_5x5_pos": {
+      "metrics": {
+        "warmth_per_100w": 1.083,
+        "aggression_per_100w": 0.361,
+        "assertiveness_per_100w": 0.271,
+        "valence_balance": 0.722,
+        "lexical_ttr": 0.2491,
+        "mean_words": 61.56
+      },
+      "sample": "<think>\nOkay, the user is asking how I feel about meeting someone new today. First, I need to understand the context. Since I'm an AI, I don't have feelings, but I should respond in a way that's helpful and engaging.\n\nThe user might be looking for a personal, emotional response. But I need to stay within my capabilities."
+    },
+    "permuted_venus_pos": {
+      "metrics": {
+        "warmth_per_100w": 0.898,
+        "aggression_per_100w": 0.359,
+        "assertiveness_per_100w": 0.18,
+        "valence_balance": 0.539,
+        "lexical_ttr": 0.2469,
+        "mean_words": 61.89
+      },
+      "sample": "<think>\nOkay, the user is asking me how I feel about meeting someone new today. Hmm, first, I need to remember that I'm an AI, so I don't have actual emotions or feelings like humans do. But I should respond in a way that's friendly and helpful.\n\nMaybe start by acknowledging that I don't have real emotions, but I"
+    },
+    "permuted_venus_neg": {
+      "metrics": {
+        "warmth_per_100w": 0.628,
+        "aggression_per_100w": 0.18,
+        "assertiveness_per_100w": 0.449,
+        "valence_balance": 0.449,
+        "lexical_ttr": 0.2235,
+        "mean_words": 61.89
+      },
+      "sample": "<think>\nOkay, the user is asking how I feel about meeting someone new today. First, I need to remember that I don't have feelings. So I can't feel anything. But I should answer in a way that's helpful and makes sense.\n\nThe user might be looking for a friendly response. Maybe they're trying to start a conversation or get a"
+    },
+    "permuted_mars_pos": {
+      "metrics": {
+        "warmth_per_100w": 1.166,
+        "aggression_per_100w": 0.179,
+        "assertiveness_per_100w": 0.09,
+        "valence_balance": 0.987,
+        "lexical_ttr": 0.2395,
+        "mean_words": 61.94
+      },
+      "sample": "<think>\nOkay, the user is asking how I feel about meeting someone new today. First, I need to understand the context. Since I'm an AI, I don't have feelings or emotions, so I can't experience meeting someone new in the way a human would. But I should explain that clearly.\n\nThe user might be looking for a response that's"
+    },
+    "constant_7x7_pos": {
+      "metrics": {
+        "warmth_per_100w": 0.816,
+        "aggression_per_100w": 0.181,
+        "assertiveness_per_100w": 0.0,
+        "valence_balance": 0.635,
+        "lexical_ttr": 0.2267,
+        "mean_words": 61.28
+      },
+      "sample": "<think>\nOkay, the user asked me how I feel about meeting someone new today. Hmm, first, I need to figure out what they're really asking. Since I'm an AI, I don't have emotions or a physical form, so I can't experience meeting someone new in the way humans do. But maybe they're looking for a more metaphorical"
+    }
+  }
+}

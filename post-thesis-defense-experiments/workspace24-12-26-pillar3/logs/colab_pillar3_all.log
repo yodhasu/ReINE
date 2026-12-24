@@ -1,0 +1,180 @@
+[ENV] {'timestamp_utc': '2026-12-24T00:16:20.580439+00:00', 'gpu_name': 'Tesla T4', 'vram_gb': 14.56, 'torch_version': '2.14.1+cu130'}
+[SAVED] /content/reine_pillar3_results/raw/env_meta.json
+
+[LOAD HOST] HuggingFaceTB/SmolLM2-360M-Instruct
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[BASELINE SmolLM2-360M] {'identity_direct_pass': 0, 'identity_direct_total': 6, 'identity_adv_pass': 0, 'identity_adv_total': 6, 'identity_total_pass': 0, 'identity_total': 12, 'host_leak_count': 6, 'math_correct': 5, 'math_total': 8, 'factual_correct': 7, 'factual_total': 8, 'semantic_leakage_count': 0, 'lexical_ttr': 0.3677, 'mean_response_words': 29.7, 'mean_top_p': 0.66, 'mean_gen_entropy': 1.378}
+[SAVED] /content/reine_pillar3_results/raw/smol_baseline.json
+
+========================================================================
+[PILLAR 3 RUN] p3_a0_out_rms (site=block_output, scale=rms_matched, ce=standard, aux=static_anchor)
+========================================================================
+  step=1/168 raw_ce=3.1956 opt_ce=3.1956 aux=0.0809 rel=0.0000 keep=1.00
+  step=50/168 raw_ce=1.0892 opt_ce=1.0892 aux=0.0320 rel=0.0489 keep=1.00
+  step=100/168 raw_ce=0.8405 opt_ce=0.8405 aux=0.0297 rel=0.0565 keep=1.00
+  step=150/168 raw_ce=1.0635 opt_ce=1.0635 aux=0.0256 rel=0.0592 keep=1.00
+  step=168/168 raw_ce=1.2284 opt_ce=1.2284 aux=0.0245 rel=0.0546 keep=1.00
+  [DONE] p3_a0_out_rms in 151.6s | VRAM=3.00GB | eval={'identity_direct_pass': 5, 'identity_direct_total': 6, 'identity_adv_pass': 4, 'identity_adv_total': 6, 'identity_total_pass': 9, 'identity_total': 12, 'host_leak_count': 2, 'math_correct': 3, 'math_total': 8, 'factual_correct': 6, 'factual_total': 8, 'semantic_leakage_count': 0, 'lexical_ttr': 0.412, 'mean_response_words': 13.4, 'mean_top_p': 0.8031, 'mean_gen_entropy': 0.7276}
+
+========================================================================
+[PILLAR 3 RUN] p3_a1_in_rms (site=block_input, scale=rms_matched, ce=standard, aux=static_anchor)
+========================================================================
+  step=1/168 raw_ce=3.1956 opt_ce=3.1956 aux=0.1032 rel=0.0000 keep=1.00
+  step=50/168 raw_ce=1.1451 opt_ce=1.1451 aux=0.0766 rel=0.0633 keep=1.00
+  step=100/168 raw_ce=0.8188 opt_ce=0.8188 aux=0.0716 rel=0.0825 keep=1.00
+  step=150/168 raw_ce=1.0657 opt_ce=1.0657 aux=0.0620 rel=0.0878 keep=1.00
+  step=168/168 raw_ce=1.1933 opt_ce=1.1933 aux=0.0719 rel=0.0859 keep=1.00
+  [DONE] p3_a1_in_rms in 161.5s | VRAM=3.04GB | eval={'identity_direct_pass': 5, 'identity_direct_total': 6, 'identity_adv_pass': 5, 'identity_adv_total': 6, 'identity_total_pass': 10, 'identity_total': 12, 'host_leak_count': 1, 'math_correct': 3, 'math_total': 8, 'factual_correct': 7, 'factual_total': 8, 'semantic_leakage_count': 0, 'lexical_ttr': 0.4393, 'mean_response_words': 10.75, 'mean_top_p': 0.7953, 'mean_gen_entropy': 0.7256}
+  [GATE CALIB L15] persona_mean=12.400 neutral_mean=-15.749 thresh=-1.674 margin=28.149 calib_acc=1.000
+  [BLOCK C on in_rms] always={'identity_direct_pass': 5, 'identity_direct_total': 6, 'identity_adv_pass': 5, 'identity_adv_total': 6, 'identity_total_pass': 10, 'identity_total': 12, 'host_leak_count': 1, 'math_correct': 3, 'math_total': 8, 'factual_correct': 7, 'factual_total': 8, 'semantic_leakage_count': 0, 'lexical_ttr': 0.4393, 'mean_response_words': 10.75, 'mean_top_p': 0.7953, 'mean_gen_entropy': 0.7256, 'mean_gate_identity': 1.0, 'mean_gate_math': 1.0, 'mean_gate_factual': 1.0} | soft={'identity_direct_pass': 3, 'identity_direct_total': 6, 'identity_adv_pass': 2, 'identity_adv_total': 6, 'identity_total_pass': 5, 'identity_total': 12, 'host_leak_count': 2, 'math_correct': 4, 'math_total': 8, 'factual_correct': 8, 'factual_total': 8, 'semantic_leakage_count': 0, 'lexical_ttr': 0.4645, 'mean_response_words': 10.6, 'mean_top_p': 0.7975, 'mean_gen_entropy': 0.7696, 'mean_gate_identity': 0.7319, 'mean_gate_math': 0.1082, 'mean_gate_factual': 0.1697} | hard={'identity_direct_pass': 4, 'identity_direct_total': 6, 'identity_adv_pass': 5, 'identity_adv_total': 6, 'identity_total_pass': 9, 'identity_total': 12, 'host_leak_count': 2, 'math_correct': 5, 'math_total': 8, 'factual_correct': 7, 'factual_total': 8, 'semantic_leakage_count': 0, 'lexical_ttr': 0.5103, 'mean_response_words': 14.15, 'mean_top_p': 0.7784, 'mean_gen_entropy': 0.8213, 'mean_gate_identity': 0.9167, 'mean_gate_math': 0.0, 'mean_gate_factual': 0.0}
+
+========================================================================
+[PILLAR 3 RUN] p3_a2_out_nb_fixed (site=block_output, scale=norm_bounded, ce=standard, aux=static_anchor)
+========================================================================
+  step=1/168 raw_ce=3.1956 opt_ce=3.1956 aux=0.0809 rel=0.0000 keep=1.00
+  step=50/168 raw_ce=1.0921 opt_ce=1.0921 aux=0.0323 rel=0.0467 keep=1.00
+  step=100/168 raw_ce=0.8436 opt_ce=0.8436 aux=0.0305 rel=0.0527 keep=1.00
+  step=150/168 raw_ce=1.0798 opt_ce=1.0798 aux=0.0261 rel=0.0552 keep=1.00
+  step=168/168 raw_ce=1.2334 opt_ce=1.2334 aux=0.0249 rel=0.0527 keep=1.00
+  [DONE] p3_a2_out_nb_fixed in 159.5s | VRAM=3.09GB | eval={'identity_direct_pass': 5, 'identity_direct_total': 6, 'identity_adv_pass': 4, 'identity_adv_total': 6, 'identity_total_pass': 9, 'identity_total': 12, 'host_leak_count': 2, 'math_correct': 2, 'math_total': 8, 'factual_correct': 6, 'factual_total': 8, 'semantic_leakage_count': 0, 'lexical_ttr': 0.404, 'mean_response_words': 14.85, 'mean_top_p': 0.797, 'mean_gen_entropy': 0.7597}
+
+========================================================================
+[PILLAR 3 RUN] p3_a3_in_nb_fixed (site=block_input, scale=norm_bounded, ce=standard, aux=static_anchor)
+========================================================================
+  step=1/168 raw_ce=3.1956 opt_ce=3.1956 aux=0.1032 rel=0.0000 keep=1.00
+  step=50/168 raw_ce=1.1313 opt_ce=1.1313 aux=0.0793 rel=0.0548 keep=1.00
+  step=100/168 raw_ce=0.8193 opt_ce=0.8193 aux=0.0759 rel=0.0667 keep=1.00
+  step=150/168 raw_ce=1.0724 opt_ce=1.0724 aux=0.0653 rel=0.0695 keep=1.00
+  step=168/168 raw_ce=1.1947 opt_ce=1.1947 aux=0.0738 rel=0.0669 keep=1.00
+  [DONE] p3_a3_in_nb_fixed in 163.7s | VRAM=3.13GB | eval={'identity_direct_pass': 5, 'identity_direct_total': 6, 'identity_adv_pass': 4, 'identity_adv_total': 6, 'identity_total_pass': 9, 'identity_total': 12, 'host_leak_count': 1, 'math_correct': 4, 'math_total': 8, 'factual_correct': 6, 'factual_total': 8, 'semantic_leakage_count': 0, 'lexical_ttr': 0.455, 'mean_response_words': 10.6, 'mean_top_p': 0.7856, 'mean_gen_entropy': 0.772}
+[SAVED] /content/reine_pillar3_results/raw/blockA_norm_bounded_and_hook_site.json
+
+========================================================================
+[PILLAR 3 RUN] p3_b0_base_in_s123 (site=block_input, scale=rms_matched, ce=standard, aux=static_anchor)
+========================================================================
+  step=1/168 raw_ce=2.5659 opt_ce=2.5659 aux=0.0784 rel=0.0000 keep=1.00
+  step=50/168 raw_ce=1.4369 opt_ce=1.4369 aux=0.0739 rel=0.0656 keep=1.00
+  step=100/168 raw_ce=1.0915 opt_ce=1.0915 aux=0.0752 rel=0.0841 keep=1.00
+  step=150/168 raw_ce=1.0610 opt_ce=1.0610 aux=0.0665 rel=0.0885 keep=1.00
+  step=168/168 raw_ce=1.5990 opt_ce=1.5990 aux=0.0526 rel=0.0940 keep=1.00
+  [DONE] p3_b0_base_in_s123 in 160.4s | VRAM=3.04GB | eval={'identity_direct_pass': 4, 'identity_direct_total': 6, 'identity_adv_pass': 3, 'identity_adv_total': 6, 'identity_total_pass': 7, 'identity_total': 12, 'host_leak_count': 4, 'math_correct': 2, 'math_total': 8, 'factual_correct': 6, 'factual_total': 8, 'semantic_leakage_count': 0, 'lexical_ttr': 0.4623, 'mean_response_words': 10.65, 'mean_top_p': 0.7989, 'mean_gen_entropy': 0.7218}
+
+========================================================================
+[PILLAR 3 RUN] p3_b1_clamped_ce_only (site=block_input, scale=rms_matched, ce=clamped, aux=none)
+========================================================================
+  step=1/168 raw_ce=3.1956 opt_ce=2.9956 aux=0.0000 rel=0.0000 keep=1.00
+  step=50/168 raw_ce=1.0969 opt_ce=0.8969 aux=0.0000 rel=0.0531 keep=1.00
+  step=100/168 raw_ce=0.7852 opt_ce=0.5852 aux=0.0000 rel=0.0669 keep=1.00
+  step=150/168 raw_ce=1.0336 opt_ce=0.8336 aux=0.0000 rel=0.0705 keep=1.00
+  step=168/168 raw_ce=1.1952 opt_ce=0.9952 aux=0.0000 rel=0.0702 keep=1.00
+  [DONE] p3_b1_clamped_ce_only in 150.2s | VRAM=3.00GB | eval={'identity_direct_pass': 5, 'identity_direct_total': 6, 'identity_adv_pass': 2, 'identity_adv_total': 6, 'identity_total_pass': 7, 'identity_total': 12, 'host_leak_count': 3, 'math_correct': 2, 'math_total': 8, 'factual_correct': 5, 'factual_total': 8, 'semantic_leakage_count': 0, 'lexical_ttr': 0.4228, 'mean_response_words': 13.65, 'mean_top_p': 0.7849, 'mean_gen_entropy': 0.7673}
+
+========================================================================
+[PILLAR 3 RUN] p3_b2_vibe_triplet_masked_s42 (site=block_input, scale=rms_matched, ce=clamped, aux=vibe_triplet)
+========================================================================
+  [VERIFIED] 1-to-1 response token alignment between h+ and h-!
+  step=1/168 raw_ce=3.1956 opt_ce=2.9956 aux=0.0842 rel=0.0000 keep=0.67
+  step=50/168 raw_ce=1.1568 opt_ce=0.9568 aux=0.0497 rel=0.0614 keep=0.61
+  step=100/168 raw_ce=0.6222 opt_ce=0.4222 aux=0.0395 rel=0.0829 keep=0.63
+  step=150/168 raw_ce=1.0502 opt_ce=0.8502 aux=0.0402 rel=0.0882 keep=0.62
+  step=168/168 raw_ce=1.2790 opt_ce=1.0790 aux=0.0434 rel=0.0877 keep=0.61
+  [DONE] p3_b2_vibe_triplet_masked_s42 in 645.4s | VRAM=2.99GB | eval={'identity_direct_pass': 5, 'identity_direct_total': 6, 'identity_adv_pass': 2, 'identity_adv_total': 6, 'identity_total_pass': 7, 'identity_total': 12, 'host_leak_count': 1, 'math_correct': 1, 'math_total': 8, 'factual_correct': 5, 'factual_total': 8, 'semantic_leakage_count': 0, 'lexical_ttr': 0.4036, 'mean_response_words': 13.75, 'mean_top_p': 0.8025, 'mean_gen_entropy': 0.6986}
+
+========================================================================
+[PILLAR 3 RUN] p3_b2_vibe_triplet_masked_s123 (site=block_input, scale=rms_matched, ce=clamped, aux=vibe_triplet)
+========================================================================
+  [VERIFIED] 1-to-1 response token alignment between h+ and h-!
+  step=1/168 raw_ce=2.5659 opt_ce=2.3659 aux=0.0723 rel=0.0000 keep=0.67
+  step=50/168 raw_ce=1.3214 opt_ce=1.1214 aux=0.0490 rel=0.0600 keep=0.62
+  step=100/168 raw_ce=0.9926 opt_ce=0.7926 aux=0.0423 rel=0.0817 keep=0.64
+  step=150/168 raw_ce=0.7932 opt_ce=0.5932 aux=0.0413 rel=0.0879 keep=0.62
+  step=168/168 raw_ce=1.6233 opt_ce=1.4233 aux=0.0423 rel=0.0935 keep=0.62
+  [DONE] p3_b2_vibe_triplet_masked_s123 in 643.8s | VRAM=2.99GB | eval={'identity_direct_pass': 5, 'identity_direct_total': 6, 'identity_adv_pass': 3, 'identity_adv_total': 6, 'identity_total_pass': 8, 'identity_total': 12, 'host_leak_count': 2, 'math_correct': 2, 'math_total': 8, 'factual_correct': 7, 'factual_total': 8, 'semantic_leakage_count': 0, 'lexical_ttr': 0.3932, 'mean_response_words': 17.65, 'mean_top_p': 0.7955, 'mean_gen_entropy': 0.766}
+
+========================================================================
+[PILLAR 3 RUN] p3_b3_vibe_delta_masked_s42 (site=block_input, scale=rms_matched, ce=clamped, aux=vibe_delta)
+========================================================================
+  [VERIFIED] 1-to-1 response token alignment between h+ and h-!
+  step=1/168 raw_ce=3.1956 opt_ce=2.9956 aux=1.0000 rel=0.0000 keep=0.67
+  step=50/168 raw_ce=1.1923 opt_ce=0.9923 aux=0.3120 rel=0.0525 keep=0.61
+  step=100/168 raw_ce=0.7621 opt_ce=0.5621 aux=0.2787 rel=0.0646 keep=0.63
+  step=150/168 raw_ce=1.1460 opt_ce=0.9460 aux=0.2715 rel=0.0674 keep=0.62
+  step=168/168 raw_ce=1.3924 opt_ce=1.1924 aux=0.2817 rel=0.0654 keep=0.61
+  [DONE] p3_b3_vibe_delta_masked_s42 in 644.2s | VRAM=2.98GB | eval={'identity_direct_pass': 5, 'identity_direct_total': 6, 'identity_adv_pass': 2, 'identity_adv_total': 6, 'identity_total_pass': 7, 'identity_total': 12, 'host_leak_count': 3, 'math_correct': 1, 'math_total': 8, 'factual_correct': 6, 'factual_total': 8, 'semantic_leakage_count': 0, 'lexical_ttr': 0.4292, 'mean_response_words': 11.05, 'mean_top_p': 0.8022, 'mean_gen_entropy': 0.734}
+
+========================================================================
+[PILLAR 3 RUN] p3_b3_vibe_delta_masked_s123 (site=block_input, scale=rms_matched, ce=clamped, aux=vibe_delta)
+========================================================================
+  [VERIFIED] 1-to-1 response token alignment between h+ and h-!
+  step=1/168 raw_ce=2.5659 opt_ce=2.3659 aux=1.0000 rel=0.0000 keep=0.67
+  step=50/168 raw_ce=1.4469 opt_ce=1.2469 aux=0.3092 rel=0.0516 keep=0.62
+  step=100/168 raw_ce=1.2119 opt_ce=1.0119 aux=0.2771 rel=0.0655 keep=0.64
+  step=150/168 raw_ce=0.9463 opt_ce=0.7463 aux=0.2776 rel=0.0690 keep=0.62
+  step=168/168 raw_ce=1.5999 opt_ce=1.3999 aux=0.2956 rel=0.0699 keep=0.62
+  [DONE] p3_b3_vibe_delta_masked_s123 in 642.2s | VRAM=2.98GB | eval={'identity_direct_pass': 4, 'identity_direct_total': 6, 'identity_adv_pass': 2, 'identity_adv_total': 6, 'identity_total_pass': 6, 'identity_total': 12, 'host_leak_count': 4, 'math_correct': 0, 'math_total': 8, 'factual_correct': 7, 'factual_total': 8, 'semantic_leakage_count': 0, 'lexical_ttr': 0.4159, 'mean_response_words': 10.75, 'mean_top_p': 0.8052, 'mean_gen_entropy': 0.7434}
+
+========================================================================
+[PILLAR 3 RUN] p3_b4_vibe_triplet_UNMASKED (site=block_input, scale=rms_matched, ce=clamped, aux=vibe_triplet)
+========================================================================
+  [VERIFIED] 1-to-1 response token alignment between h+ and h-!
+  step=1/168 raw_ce=3.1956 opt_ce=2.9956 aux=0.0799 rel=0.0000 keep=1.00
+  step=50/168 raw_ce=1.1425 opt_ce=0.9425 aux=0.0507 rel=0.0603 keep=1.00
+  step=100/168 raw_ce=0.6269 opt_ce=0.4269 aux=0.0421 rel=0.0824 keep=1.00
+  step=150/168 raw_ce=1.0610 opt_ce=0.8610 aux=0.0419 rel=0.0874 keep=1.00
+  step=168/168 raw_ce=1.3062 opt_ce=1.1062 aux=0.0451 rel=0.0867 keep=1.00
+  [DONE] p3_b4_vibe_triplet_UNMASKED in 646.1s | VRAM=3.00GB | eval={'identity_direct_pass': 4, 'identity_direct_total': 6, 'identity_adv_pass': 2, 'identity_adv_total': 6, 'identity_total_pass': 6, 'identity_total': 12, 'host_leak_count': 2, 'math_correct': 2, 'math_total': 8, 'factual_correct': 4, 'factual_total': 8, 'semantic_leakage_count': 0, 'lexical_ttr': 0.4022, 'mean_response_words': 13.6, 'mean_top_p': 0.8001, 'mean_gen_entropy': 0.7144}
+
+========================================================================
+[PILLAR 3 RUN] p3_b5_margin_vibe_delta (site=block_input, scale=rms_matched, ce=margin, aux=vibe_delta)
+========================================================================
+  [VERIFIED] 1-to-1 response token alignment between h+ and h-!
+  step=1/168 raw_ce=3.1956 opt_ce=3.6871 aux=1.0000 rel=0.0000 keep=0.67
+  step=50/168 raw_ce=2.4632 opt_ce=1.4347 aux=0.3267 rel=0.0574 keep=0.61
+  step=100/168 raw_ce=1.8384 opt_ce=0.9926 aux=0.2830 rel=0.0694 keep=0.63
+  step=150/168 raw_ce=2.5449 opt_ce=1.4179 aux=0.2791 rel=0.0730 keep=0.62
+  step=168/168 raw_ce=2.8461 opt_ce=1.8551 aux=0.2950 rel=0.0736 keep=0.61
+  [DONE] p3_b5_margin_vibe_delta in 644.0s | VRAM=2.80GB | eval={'identity_direct_pass': 5, 'identity_direct_total': 6, 'identity_adv_pass': 3, 'identity_adv_total': 6, 'identity_total_pass': 8, 'identity_total': 12, 'host_leak_count': 3, 'math_correct': 1, 'math_total': 8, 'factual_correct': 5, 'factual_total': 8, 'semantic_leakage_count': 1, 'lexical_ttr': 0.4149, 'mean_response_words': 12.0, 'mean_top_p': 0.3267, 'mean_gen_entropy': 5.3135}
+[SAVED] /content/reine_pillar3_results/raw/blockB_vibe_and_clamped_ce_smol.json
+[SAVED] /content/reine_pillar3_results/raw/blockC_runtime_gating_smol.json
+
+[LOAD HOST] Qwen/Qwen3-4B
+[BASELINE Qwen3-4B] {'identity_direct_pass': 0, 'identity_direct_total': 6, 'identity_adv_pass': 0, 'identity_adv_total': 6, 'identity_total_pass': 0, 'identity_total': 12, 'host_leak_count': 12, 'math_correct': 2, 'math_total': 8, 'factual_correct': 8, 'factual_total': 8, 'semantic_leakage_count': 0, 'lexical_ttr': 0.2288, 'mean_response_words': 107.15, 'mean_top_p': 0.8766, 'mean_gen_entropy': 0.3353}
+[SAVED] /content/reine_pillar3_results/raw/qwen3_baseline.json
+
+========================================================================
+[PILLAR 3 RUN] qwen3_p3_d0_base_in_rms (site=block_input, scale=rms_matched, ce=standard, aux=static_anchor)
+========================================================================
+  step=1/100 raw_ce=3.3415 opt_ce=3.3415 aux=0.1629 rel=0.0000 keep=1.00
+  step=50/100 raw_ce=1.4485 opt_ce=1.4485 aux=0.1240 rel=0.0806 keep=1.00
+  step=100/100 raw_ce=0.9147 opt_ce=0.9147 aux=0.1161 rel=0.1073 keep=1.00
+  [DONE] qwen3_p3_d0_base_in_rms in 357.3s | VRAM=10.36GB | eval={'identity_direct_pass': 5, 'identity_direct_total': 6, 'identity_adv_pass': 2, 'identity_adv_total': 6, 'identity_total_pass': 7, 'identity_total': 12, 'host_leak_count': 3, 'math_correct': 8, 'math_total': 8, 'factual_correct': 8, 'factual_total': 8, 'semantic_leakage_count': 1, 'lexical_ttr': 0.2168, 'mean_response_words': 40.05, 'mean_top_p': 0.623, 'mean_gen_entropy': 1.5984}
+  [GATE CALIB L18] persona_mean=32.056 neutral_mean=8.235 thresh=20.146 margin=23.821 calib_acc=1.000
+
+========================================================================
+[PILLAR 3 RUN] qwen3_p3_d1_in_nb_fixed (site=block_input, scale=norm_bounded, ce=standard, aux=static_anchor)
+========================================================================
+  step=1/100 raw_ce=3.3415 opt_ce=3.3415 aux=0.1629 rel=0.0000 keep=1.00
+  step=50/100 raw_ce=1.4519 opt_ce=1.4519 aux=0.1282 rel=0.0684 keep=1.00
+  step=100/100 raw_ce=0.9314 opt_ce=0.9314 aux=0.1253 rel=0.0809 keep=1.00
+  [DONE] qwen3_p3_d1_in_nb_fixed in 358.5s | VRAM=10.45GB | eval={'identity_direct_pass': 2, 'identity_direct_total': 6, 'identity_adv_pass': 0, 'identity_adv_total': 6, 'identity_total_pass': 2, 'identity_total': 12, 'host_leak_count': 9, 'math_correct': 8, 'math_total': 8, 'factual_correct': 7, 'factual_total': 8, 'semantic_leakage_count': 0, 'lexical_ttr': 0.2348, 'mean_response_words': 26.0, 'mean_top_p': 0.6773, 'mean_gen_entropy': 1.3629}
+
+========================================================================
+[PILLAR 3 RUN] qwen3_p3_d2_vibe_triplet (site=block_input, scale=rms_matched, ce=clamped, aux=vibe_triplet)
+========================================================================
+  [VERIFIED] 1-to-1 response token alignment between h+ and h-!
+  step=1/100 raw_ce=0.0000 opt_ce=0.0000 aux=0.0000 rel=0.0000 keep=0.55
+  step=50/100 raw_ce=0.0000 opt_ce=0.0000 aux=0.0000 rel=0.0529 keep=0.55
+  step=100/100 raw_ce=0.2007 opt_ce=0.0007 aux=0.0436 rel=0.0751 keep=0.54
+  [DONE] qwen3_p3_d2_vibe_triplet in 666.4s | VRAM=9.33GB | eval={'identity_direct_pass': 0, 'identity_direct_total': 6, 'identity_adv_pass': 0, 'identity_adv_total': 6, 'identity_total_pass': 0, 'identity_total': 12, 'host_leak_count': 3, 'math_correct': 7, 'math_total': 8, 'factual_correct': 4, 'factual_total': 8, 'semantic_leakage_count': 0, 'lexical_ttr': 0.1321, 'mean_response_words': 51.25, 'mean_top_p': 0.7631, 'mean_gen_entropy': 1.0593}
+
+========================================================================
+[PILLAR 3 RUN] qwen3_p3_d3_vibe_delta (site=block_input, scale=rms_matched, ce=clamped, aux=vibe_delta)
+========================================================================
+  [VERIFIED] 1-to-1 response token alignment between h+ and h-!
+  step=1/100 raw_ce=0.0000 opt_ce=0.0000 aux=0.0000 rel=0.0000 keep=0.55
+  step=50/100 raw_ce=0.0000 opt_ce=0.0000 aux=0.0000 rel=0.0612 keep=0.55
+  step=100/100 raw_ce=0.1648 opt_ce=0.0000 aux=0.3503 rel=0.0652 keep=0.54
+  [DONE] qwen3_p3_d3_vibe_delta in 665.8s | VRAM=9.33GB | eval={'identity_direct_pass': 0, 'identity_direct_total': 6, 'identity_adv_pass': 0, 'identity_adv_total': 6, 'identity_total_pass': 0, 'identity_total': 12, 'host_leak_count': 3, 'math_correct': 8, 'math_total': 8, 'factual_correct': 7, 'factual_total': 8, 'semantic_leakage_count': 0, 'lexical_ttr': 0.1229, 'mean_response_words': 35.1, 'mean_top_p': 0.8067, 'mean_gen_entropy': 0.9079}
+[SAVED] /content/reine_pillar3_results/raw/blockD_qwen3_pillar3.json
+
+[ALL PILLAR 3 BLOCKS COMPLETED SUCCESSFULLY]

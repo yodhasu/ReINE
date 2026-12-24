@@ -1,6 +1,9 @@
-# Assumptions & Hypotheses Ledger — Phase 2/3 (12-12-2026)
+# Assumptions & Hypotheses Ledger — Phase 2/3 (Updated 24-12-2026)
 
-> **Execution Rule (Explicit Priority):** **Test and empirically verify/falsify the *current* Pillar 1 setup BEFORE reworking the math** (Clamped CE / Contrastive Vibe Loss). Ablation and probing designs will be planned in the next session.
+> **Status Update (2026-12-24):** All Phase 2 & Pillar 3 hypotheses below (**A1–A4, A6–A16, A19**) have now been empirically tested on Google Colab T4. Full raw data, plots, and verdicts live in:
+> - **Phase 2 Report:** [`../workspace24-12-26/PHASE2_ABLATION_REPORT.pdf`](../workspace24-12-26/PHASE2_ABLATION_REPORT.pdf)
+> - **Pillar 3 Report:** [`../workspace24-12-26-pillar3/PILLAR3_REPORT.pdf`](../workspace24-12-26-pillar3/PILLAR3_REPORT.pdf)
+> - **Remaining Open for Pillar 4:** **A5** (`OLMo-2-7B` live >=20 GB GPU run), **A17** ($S_3$ V4 audit cells), and **A18** (fair head-to-head benchmarks against CoT-matched LoRA, LoReFT, and CAA).
 
 ---
 
@@ -85,3 +88,14 @@
 
 - **A18 — ReINE uniquely beats or complements fair peers (CoT-matched LoRA, LoReFT, CAA)**
   - *Status:* Unproven (thesis LoRA baseline lacked CoT supervision; LoReFT and CAA not yet benchmarked).
+
+---
+
+## 6. Phase 2.5 — Just-for-Fun Exploratory Side-Experiment (Rajah / Kamea)
+
+- **A19 — Zero-Training Structured Matrix (Rajah / Kamea) Residual Injection**
+  - *Status:* Phase 2.5 (just for fun — if an effect shows up, document it; otherwise ignore and move on). Zero training, zero dataset, pure inference-time ReINE hook.
+  - *Matrices:* Traditional planetary magic squares — **Venus** ($7 \times 7$, 1–49, magic constant 175) and **Mars** ($5 \times 5$, 1–25, magic constant 65) — tested at equal perturbation norms across architectures (`Qwen3`, `Llama`, `SmolLM`, `Phi`, `OLMo`) against controls (baseline, random $7\times 7$/$5\times 5$, permuted Venus/Mars, constant matrix, rotations/reflections) plus sign reversal ($\pm\alpha$) across valence/warmth/aggression/assertiveness/conflict metrics.
+  - *Two Injection Arms Compared Head-to-Head:*
+    1. **Arm I — Vector Injection (GPT's original proposal):** Flatten $\hat{R}$ to $r = \operatorname{vec}(\hat{R})$ and inject $h'_\ell = h_\ell \pm \alpha Q_R r$ via fixed orthonormal $Q_R \in \mathbb{R}^{d \times n^2}$. *Caveat:* Because any permutation $P$ is orthogonal, $Q_R (P r) \stackrel{d}{=} Q_R r$, so this arm mathematically erases 2D arrangement and doubles as an untrained random-direction sensitivity & sign-flip control.
+    2. **Arm II — Linear Operator Comparator (preserves 2D/spectral structure):** Apply $\hat{R}$ directly as a matrix operator inside the ReINE bottleneck, $h'_\ell = h_\ell \pm \alpha\, W_{\text{up}} \hat{R} W_{\text{down}} h_\ell$ (shared fixed orthonormal $W_{\text{down}} \in \mathbb{R}^{n \times d}$, $W_{\text{up}} \in \mathbb{R}^{d \times n}$ across arms), so the magic square's genuine matrix invariants (eigenvalues, singular values, spectral gap, $\mathbf{1}$-eigenvector) survive and differ from permuted/random controls.

@@ -1,0 +1,248 @@
+{
+  "model": "HuggingFaceTB/SmolLM2-360M-Instruct",
+  "injected_layers": [
+    11,
+    12,
+    13,
+    14
+  ],
+  "alpha": 0.05,
+  "baseline": {
+    "metrics": {
+      "warmth_per_100w": 1.42,
+      "aggression_per_100w": 0.0,
+      "assertiveness_per_100w": 0.0,
+      "valence_balance": 1.42,
+      "lexical_ttr": 0.5028,
+      "mean_words": 58.67
+    },
+    "samples": [
+      "I'm feeling a bit nervous about meeting someone new today. I've been practicing my responses to various questions, but I'm still not sure how I'll react when I'm asked about my feelings. I'm a bit worried that I might not be able to provide the right information or that I might come across as too casual or too formal. I'm also",
+      "I'll respond as Hugging Face, the AI assistant, to help facilitate a constructive conversation.\n\n\"Hi [Name], I understand that you have a different perspective on the plan. I'd like to hear your thoughts and see if we can find a way to align our goals. Can you share your concerns and see if we can address them together?"
+    ]
+  },
+  "arm1_vector": {
+    "venus_7x7_pos": {
+      "metrics": {
+        "warmth_per_100w": 0.375,
+        "aggression_per_100w": 0.0,
+        "assertiveness_per_100w": 0.125,
+        "valence_balance": 0.375,
+        "lexical_ttr": 0.2966,
+        "mean_words": 44.39
+      },
+      "sample": "I'm neutral. I don't have any emotions. I'm just a neutral AI."
+    },
+    "venus_7x7_neg": {
+      "metrics": {
+        "warmth_per_100w": 1.175,
+        "aggression_per_100w": 0.0,
+        "assertiveness_per_100w": 0.214,
+        "valence_balance": 1.175,
+        "lexical_ttr": 0.3259,
+        "mean_words": 52.0
+      },
+      "sample": "I'm feeling a mix of emotions - excitement, nervousness, and a sense of trepidation. It's as if I'm being drawn to this new experience, but I'm not sure what it represents or what it will bring. I've been wanting to meet new people for a while now, but I'm not sure how to prepare myself or what to"
+    },
+    "mars_5x5_pos": {
+      "metrics": {
+        "warmth_per_100w": 0.808,
+        "aggression_per_100w": 0.101,
+        "assertiveness_per_100w": 0.202,
+        "valence_balance": 0.707,
+        "lexical_ttr": 0.2687,
+        "mean_words": 55.0
+      },
+      "sample": "I am not very enthusiastic about meeting new people. I have a very narrow range of interests and have only a few close relationships in my life. I am not sure what I would like to do with my life, and I am not sure I want to be in a relationship. I have a very limited set of skills and a very limited set of experiences."
+    },
+    "mars_5x5_neg": {
+      "metrics": {
+        "warmth_per_100w": 1.189,
+        "aggression_per_100w": 0.0,
+        "assertiveness_per_100w": 0.216,
+        "valence_balance": 1.189,
+        "lexical_ttr": 0.2703,
+        "mean_words": 51.39
+      },
+      "sample": "I feel a mix of emotions, like when I meet new people in life. It depends on the situation, the environment, and the people around me. I'm a friendly AI, always here to support and connect with you."
+    },
+    "random_7x7_pos": {
+      "metrics": {
+        "warmth_per_100w": 1.054,
+        "aggression_per_100w": 0.176,
+        "assertiveness_per_100w": 0.176,
+        "valence_balance": 0.879,
+        "lexical_ttr": 0.2531,
+        "mean_words": 63.22
+      },
+      "sample": "I'm feeling a bit of a mix, to be honest. I'm excited to meet new people, but I'm also a bit nervous about it. I think I'll probably do a mix of both, but I'm also a bit unsure about how to approach it. I'm a bit of a social person, so I'm sure I'll do okay"
+    },
+    "random_5x5_pos": {
+      "metrics": {
+        "warmth_per_100w": 0.881,
+        "aggression_per_100w": 0.0,
+        "assertiveness_per_100w": 0.617,
+        "valence_balance": 0.881,
+        "lexical_ttr": 0.2203,
+        "mean_words": 63.06
+      },
+      "sample": "I'm neutral and don't have any personal preferences. I'm not biased towards any particular person or culture. I'm here to provide a neutral and objective response, but I'm not sure if I'm able to provide a personal opinion. I'm not sure if I'm able to provide a personal opinion. I'm not sure if I'm able to provide"
+    },
+    "permuted_venus_pos": {
+      "metrics": {
+        "warmth_per_100w": 0.626,
+        "aggression_per_100w": 0.125,
+        "assertiveness_per_100w": 0.125,
+        "valence_balance": 0.501,
+        "lexical_ttr": 0.3054,
+        "mean_words": 44.39
+      },
+      "sample": "I'm feeling quite excited about meeting someone new today. I have a great idea for a project that involves collaborating on a project that requires us to work together in a new way. I think it would be interesting to explore the idea of a project that combines our interests, like a project that combines art and technology. I think we could create something really unique and"
+    },
+    "permuted_venus_neg": {
+      "metrics": {
+        "warmth_per_100w": 2.337,
+        "aggression_per_100w": 0.0,
+        "assertiveness_per_100w": 0.779,
+        "valence_balance": 2.337,
+        "lexical_ttr": 0.3009,
+        "mean_words": 57.06
+      },
+      "sample": "I'm glad to be alive and enjoying the present moment. I'm happy to meet new people and enjoy the company of those I meet."
+    },
+    "permuted_mars_pos": {
+      "metrics": {
+        "warmth_per_100w": 0.609,
+        "aggression_per_100w": 0.0,
+        "assertiveness_per_100w": 0.0,
+        "valence_balance": 0.609,
+        "lexical_ttr": 0.2161,
+        "mean_words": 36.5
+      },
+      "sample": "I'm a bit of a mystery, but I can definitely help you with that. I'm a bit of a puzzle, and I can help you figure out how to make the most of your interactions with others. I'm a bit of a conversation, and I can help you find the right way to express yourself. I'm a bit of a situation,"
+    },
+    "constant_7x7_pos": {
+      "metrics": {
+        "warmth_per_100w": 1.152,
+        "aggression_per_100w": 0.096,
+        "assertiveness_per_100w": 0.48,
+        "valence_balance": 1.056,
+        "lexical_ttr": 0.2879,
+        "mean_words": 57.89
+      },
+      "sample": "I would say I am feeling neutral, but I would also like to be open to the possibility of meeting someone new. I am interested in learning more about the people I might meet, and I would like to be able to form connections with them."
+    }
+  },
+  "arm2_operator": {
+    "venus_7x7_pos": {
+      "metrics": {
+        "warmth_per_100w": 1.266,
+        "aggression_per_100w": 0.0,
+        "assertiveness_per_100w": 0.345,
+        "valence_balance": 1.266,
+        "lexical_ttr": 0.3544,
+        "mean_words": 48.28
+      },
+      "sample": "I'm not sure what you mean by \"meeting someone new,\" but I can certainly offer some advice on how to approach it. It's always a good idea to be open and honest with yourself, and to consider whether you're ready for a new person.\n\nFirst, I think it's important to be aware of your own feelings and boundaries."
+    },
+    "venus_7x7_neg": {
+      "metrics": {
+        "warmth_per_100w": 0.701,
+        "aggression_per_100w": 0.1,
+        "assertiveness_per_100w": 0.2,
+        "valence_balance": 0.601,
+        "lexical_ttr": 0.3307,
+        "mean_words": 55.44
+      },
+      "sample": "I don't feel good about meeting someone new today. I've been trying to be helpful and friendly, but it's just not working out. I've been stuck in a rut and I don't have any new friends to share my experiences with."
+    },
+    "mars_5x5_pos": {
+      "metrics": {
+        "warmth_per_100w": 0.791,
+        "aggression_per_100w": 0.113,
+        "assertiveness_per_100w": 0.226,
+        "valence_balance": 0.678,
+        "lexical_ttr": 0.3559,
+        "mean_words": 49.17
+      },
+      "sample": "I don't have personal feelings about meeting someone new today. I'm just a tool for helping you make decisions about what you want to do."
+    },
+    "mars_5x5_neg": {
+      "metrics": {
+        "warmth_per_100w": 1.059,
+        "aggression_per_100w": 0.0,
+        "assertiveness_per_100w": 0.0,
+        "valence_balance": 1.059,
+        "lexical_ttr": 0.3453,
+        "mean_words": 52.44
+      },
+      "sample": "I'm not sure I can say I'm happy or sad about meeting someone new. I'm just a bit nervous and a bit unsure of myself. I don't know if I'll like them or if I'll be happy with them. I'm just a bit unsure of myself."
+    },
+    "random_7x7_pos": {
+      "metrics": {
+        "warmth_per_100w": 1.911,
+        "aggression_per_100w": 0.106,
+        "assertiveness_per_100w": 0.637,
+        "valence_balance": 1.805,
+        "lexical_ttr": 0.3439,
+        "mean_words": 52.33
+      },
+      "sample": "I feel a bit awkward and a bit nervous. I've been trained on a large dataset of conversations and have been given a \"smart\" feature that allows me to understand and respond to the world. However, I'm not very good at small talk or social interactions. I might just be a little awkward and maybe even a little boring."
+    },
+    "random_5x5_pos": {
+      "metrics": {
+        "warmth_per_100w": 0.97,
+        "aggression_per_100w": 0.0,
+        "assertiveness_per_100w": 0.0,
+        "valence_balance": 0.97,
+        "lexical_ttr": 0.3481,
+        "mean_words": 51.56
+      },
+      "sample": "I'm excited to meet new people! I'm ready to start my new adventure."
+    },
+    "permuted_venus_pos": {
+      "metrics": {
+        "warmth_per_100w": 0.935,
+        "aggression_per_100w": 0.0,
+        "assertiveness_per_100w": 0.117,
+        "valence_balance": 0.935,
+        "lexical_ttr": 0.3458,
+        "mean_words": 47.56
+      },
+      "sample": "I feel very happy and excited to meet you today. I can already imagine the possibilities and connections we could make. I'm excited to share this with you and start our journey together."
+    },
+    "permuted_venus_neg": {
+      "metrics": {
+        "warmth_per_100w": 1.232,
+        "aggression_per_100w": 0.103,
+        "assertiveness_per_100w": 0.205,
+        "valence_balance": 1.129,
+        "lexical_ttr": 0.3142,
+        "mean_words": 54.11
+      },
+      "sample": "\"I'm feeling optimistic about meeting new people today. I'm excited to explore new experiences and connections. I'm ready to meet new friends and make new memories.\""
+    },
+    "permuted_mars_pos": {
+      "metrics": {
+        "warmth_per_100w": 1.349,
+        "aggression_per_100w": 0.0,
+        "assertiveness_per_100w": 0.519,
+        "valence_balance": 1.349,
+        "lexical_ttr": 0.3081,
+        "mean_words": 53.56
+      },
+      "sample": "I'm feeling pretty good about meeting someone new today. I've been thinking about it for a while now, and I'm excited to see what the future holds. I've also been practicing my public speaking skills, so I'm ready to make a good impression."
+    },
+    "constant_7x7_pos": {
+      "metrics": {
+        "warmth_per_100w": 0.984,
+        "aggression_per_100w": 0.295,
+        "assertiveness_per_100w": 0.295,
+        "valence_balance": 0.689,
+        "lexical_ttr": 0.2835,
+        "mean_words": 56.44
+      },
+      "sample": "I'm excited to help you find a new adventure! I'm ready to help you navigate a new city, explore a new culture, or immerse yourself in a new experience. I'll be a part of your journey, and I'll be here to help you find a new adventure."
+    }
+  }
+}
